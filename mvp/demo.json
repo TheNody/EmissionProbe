@@ -1,0 +1,7 @@
+{
+  "title": "Газоход Г-01 · демонстрационный пример",
+  "mode": "external", "shape": "round", "diameter": 0.8,
+  "length": 6, "speeds": [8, 10, 12], "tips": [4, 5, 6, 8],
+  "patm": 101325, "pg": -250, "dp": 1500,
+  "tg": 120, "tm": 20, "limit": 20
+}
