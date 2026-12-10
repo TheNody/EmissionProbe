@@ -1,0 +1,11 @@
+.git
+app
+gradle
+.gradle
+deliverables
+docs
+tests
+tools
+data
+**/__pycache__
+*.zip

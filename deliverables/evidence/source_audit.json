@@ -1,0 +1,2770 @@
+{
+  "source_revision": "981e4d9c2d41673e0bd8951e16ddfa9a66a89227",
+  "supplied_files": [
+    {
+      "path": "Лаб_Общее 1-5\\3 лаб задание.pdf",
+      "bytes": 113545,
+      "sha256": "187bba88541a14fcb95ee816e96ed33ac3ce1b1398be88c99560fecf27f4a320",
+      "pages": 6,
+      "extracted_chars": 7583
+    },
+    {
+      "path": "Лаб_Общее 1-5\\3 лаб решение.docx",
+      "bytes": 566707,
+      "sha256": "48a5e3a310f77f3b027645c436f01fe4271a668a43d8351ed28521366fdf0973",
+      "tables": 0,
+      "embedded_images": 5,
+      "hyperlinks": [],
+      "extracted_chars": 56
+    },
+    {
+      "path": "Лаб_Общее 1-5\\PR4_Organizatsia_razrabotki_9OcNGL.docx",
+      "bytes": 50243,
+      "sha256": "5a17b3f0bc87128febebbf9a9e601c4d2b84c25666b6eae5029952637512fa36",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 8384
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Выступления участников — EmissionProbe\\01_Додонов_Никита.docx",
+      "bytes": 41043,
+      "sha256": "4d26f6a79314316024e72bbd378d45579d72c20ddab90cab093aed27d1f66155",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 6603
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Выступления участников — EmissionProbe\\02_Быконя_Алексей.docx",
+      "bytes": 41153,
+      "sha256": "26d4d5f0c69715007a43c434e07acac2c5120e5c3092d4d0a312002b51a4c909",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 6742
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Выступления участников — EmissionProbe\\03_Солдаткин_Александр.docx",
+      "bytes": 41118,
+      "sha256": "aafb02b52b38cc7e62a78ca3d1cd4b95c03d8be251a37b4aec3cc76e518e1fe5",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 6721
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Выступления участников — EmissionProbe\\04_Чекмарёв_Александр.docx",
+      "bytes": 41279,
+      "sha256": "c1fa21371774eadd4552cf9e52c6e236ad820fc01b06f172d4b5692ba2a948c7",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 6802
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Выступления участников — EmissionProbe\\05_Игнашев_Степан.docx",
+      "bytes": 41251,
+      "sha256": "e32aa936027fef9daeb857bbec2ae33f07da1be32cab4d9f546bc6f559b779e9",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 6671
+    },
+    {
+      "path": "Лаб_Общее 1-5\\зад1.txt",
+      "bytes": 5225,
+      "sha256": "21370bfa739acd4e623dce959a80b4e2b553d84cefb91ac9f79e3bcfc012f9b3",
+      "extracted_chars": 2913
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Задание 5 Проектирование архитектуры и разработка работающего прототипа.pdf",
+      "bytes": 121989,
+      "sha256": "654fca11f81676e4fc110a1e0672f2defc1e668a4c3f1faf150522e195364e30",
+      "pages": 8,
+      "extracted_chars": 10923
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Задание2.pdf",
+      "bytes": 137560,
+      "sha256": "8036763c36643d8b38ddcfad4a2fd9d543919e4fd31c7e114afc7609870bab42",
+      "pages": 3,
+      "extracted_chars": 3703
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Итоговые выступления и отчёты — работы 1–4\\01_Додонов_Никита.docx",
+      "bytes": 42673,
+      "sha256": "729505ee72de7bc1e1b7eb12b195483620d26544bf8b59e8b314b3630be8f3da",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 10419
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Итоговые выступления и отчёты — работы 1–4\\02_Быконя_Алексей.docx",
+      "bytes": 42889,
+      "sha256": "397a2a174571e1db3f51a60e8a60f7cd7f96243c39627fdb432f6d660cad4dfd",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 10593
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Итоговые выступления и отчёты — работы 1–4\\03_Солдаткин_Александр.docx",
+      "bytes": 42684,
+      "sha256": "93734d8073c6f3e25855c385235a782b424f250de20cc6a893dfe8cadfbd3d16",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 10399
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Итоговые выступления и отчёты — работы 1–4\\04_Чекмарёв_Александр.docx",
+      "bytes": 42797,
+      "sha256": "069419377be035798ac4ba3c29aa9d10e806688da302f4bc028ad49cfe5bea3a",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 10465
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Итоговые выступления и отчёты — работы 1–4\\05_Игнашев_Степан.docx",
+      "bytes": 42905,
+      "sha256": "6425d71faad95ff2f7b9205c790886521e407e3efccc9c3bf2ff3070deba7c7c",
+      "tables": 1,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 10548
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Итоговые выступления и отчёты — работы 1–4\\Додонов_Никита_Личный_вклад_и_архитектура_MVP.docx",
+      "bytes": 39036,
+      "sha256": "2dac4671c4aab505eeede31a9da3a54c3e9e4a3fe232a14143f3168bfd43ddbe",
+      "tables": 0,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 4288
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Итоговые выступления и отчёты — работы 1–4\\Додонов_Никита_Разработчик_Вклад_в_проект.docx",
+      "bytes": 39273,
+      "sha256": "74960ce36e6bfa473e4f47a5e1842043f47a790a98cf529f3823f96d00f63577",
+      "tables": 0,
+      "embedded_images": 0,
+      "hyperlinks": [],
+      "extracted_chars": 4975
+    },
+    {
+      "path": "Лаб_Общее 1-5\\лаб1.docx",
+      "bytes": 45958,
+      "sha256": "07da72099b9b1a9b7c943278164a3111073dc5a5cc0582382d153c8b3586143f",
+      "tables": 3,
+      "embedded_images": 0,
+      "hyperlinks": [
+        "https://github.com/TheNody/EmissionProbe",
+        "https://www.ycombinator.com/companies/sinai",
+        "https://www.ycombinator.com/companies/carbonchain",
+        "https://www.ycombinator.com/companies/carbonfact",
+        "https://apexinst.com/product/xc-5000-console/",
+        "https://tecora.com/en/produit/automatic-isokinetic-sampler-emitest-iso-2/",
+        "https://protect.gost.ru/gost/details/6c29f330-4f6a-492e-a3da-ce15b9477bce"
+      ],
+      "extracted_chars": 12962
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Лаб3.docx",
+      "bytes": 566707,
+      "sha256": "48a5e3a310f77f3b027645c436f01fe4271a668a43d8351ed28521366fdf0973",
+      "tables": 0,
+      "embedded_images": 5,
+      "hyperlinks": [],
+      "extracted_chars": 56
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Отчёты по четырём работам — EmissionProbe\\Приложения\\Исходники_для_проверки\\DatabaseModule.kt",
+      "bytes": 4362,
+      "sha256": "d6288978e8ffa320fc438f03af8164f270f778c8cbfcb7bc509c2547631712f6",
+      "extracted_chars": 4362
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Отчёты по четырём работам — EmissionProbe\\Приложения\\Исходники_для_проверки\\ExternalExcelExporter.kt",
+      "bytes": 5483,
+      "sha256": "f2c9093905344ef32383c377ec82203ac2a63cc57a1685711f97296dbd8ad340",
+      "extracted_chars": 5177
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Отчёты по четырём работам — EmissionProbe\\Приложения\\Исходники_для_проверки\\GostKiTable.kt",
+      "bytes": 2441,
+      "sha256": "0fcdfa04f615bb48e795fe81f263f7b43d0e0e5de6c2f919f995365b701627d8",
+      "extracted_chars": 2441
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Отчёты по четырём работам — EmissionProbe\\Приложения\\Исходники_для_проверки\\GOSTMeasurementTable.kt",
+      "bytes": 4167,
+      "sha256": "fc51713e065546606a647df1ebc509b24605066baf1359f2a13d77da2cbf4b28",
+      "extracted_chars": 4105
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Отчёты по четырём работам — EmissionProbe\\Приложения\\Исходники_для_проверки\\LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "extracted_chars": 35149
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Отчёты по четырём работам — EmissionProbe\\Приложения\\Исходники_для_проверки\\RoomMigrations.kt",
+      "bytes": 897,
+      "sha256": "75eff0d6625f463716fa7ebdc261b75933c067a68bf4270966c98616e8102e24",
+      "extracted_chars": 897
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Отчёты по четырём работам — EmissionProbe\\Приложения\\Исходники_для_проверки\\ValidateExternalCalculationUseCase.kt",
+      "bytes": 861,
+      "sha256": "82eb590b89107ee125234236ad7ac357574b03da40c4c9c51670a813ce7e75be",
+      "extracted_chars": 861
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Отчёты по четырём работам — EmissionProbe\\Приложения\\Исходники_для_проверки\\ValidateInternalCalculationUseCase.kt",
+      "bytes": 855,
+      "sha256": "6c5aa08d335a07295b5f509c8eb566104abe8a5bf14c52a9c0d9a5f7542c4fe0",
+      "extracted_chars": 855
+    },
+    {
+      "path": "Лаб_Общее 1-5\\Отчёты по четырём работам — EmissionProbe\\Приложения\\Результаты_статических_проверок.json",
+      "bytes": 3903,
+      "sha256": "625c52a2dd95c28f4d01170a26437dde07e12b822ba6f14183cfb1dc50907f7a",
+      "extracted_chars": 2785
+    }
+  ],
+  "legacy_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 305,
+      "sha256": "f5bc1bfaf174c45d9826a026abdbae26ca6d5e3b8c8be90e1f1062567bc76d6e",
+      "lines": 21,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "lines": 674,
+      "todo_count": 0,
+      "declared_types": [
+        "displays",
+        "presents",
+        "that",
+        "code",
+        "code",
+        "code",
+        "definition",
+        "code",
+        "code",
+        "code",
+        "code",
+        "code",
+        "code",
+        "code",
+        "code",
+        "code",
+        "code",
+        "code",
+        "code",
+        "code",
+        "code",
+        "of",
+        "code",
+        "code",
+        "code"
+      ]
+    },
+    {
+      "path": "README.md",
+      "bytes": 4048,
+      "sha256": "de1aaf9c2945e42f73500ab1209ed9d0b1d530e42745392a484a3de2c144f38f",
+      "lines": 81,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/.gitignore",
+      "bytes": 6,
+      "sha256": "5c3174b74edc6f2b9e0743594b8bd3c7f31e4f4405758cc9872b3fe1de1d28b4",
+      "lines": 1,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "bytes": 2597,
+      "sha256": "8088a4505c6c242e240ebea316fd287d2bf871bd42453e8c278a9cb9293ce18a",
+      "lines": 98,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "bytes": 1806,
+      "sha256": "226956a8f895277b2c03e81eb081aabd17777d51dcb4f45f6f16e92a12b942bb",
+      "lines": 66,
+      "todo_count": 0,
+      "declared_types": [
+        "name",
+        "fqcn",
+        "android",
+        "dagger",
+        "javax",
+        "com",
+        "dagger",
+        "org",
+        "org",
+        "org",
+        "org",
+        "org",
+        "com"
+      ]
+    },
+    {
+      "path": "app/schemas/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app/src/androidTest/java/com/calculation/tipcalculation/ExampleInstrumentedTest.kt",
+      "bytes": 687,
+      "sha256": "9107ae90eef3beeb857a0b2ae5fee210adadf9007ad39597886fdc3c06033dc0",
+      "lines": 24,
+      "todo_count": 0,
+      "declared_types": [
+        "ExampleInstrumentedTest"
+      ]
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "bytes": 1637,
+      "sha256": "8fb9a5a340179a5e133bf4e2bc2e396a287445eed2e1474e2b6be7d4aed77b8f",
+      "lines": 42,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/ic_launcher-playstore.png",
+      "bytes": 281682,
+      "sha256": "35aea130514a9b56dce21b0aaae70476e5a714bd5fc40e5cc7efd73d86eeb265"
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/AppDatabase.kt",
+      "bytes": 978,
+      "sha256": "497af7304a9daa05a83cdd12248d1088f293cc7cbf6717c2b0c750e89c7b94de",
+      "lines": 31,
+      "todo_count": 0,
+      "declared_types": [
+        "AppDatabase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/ExportedReportsStore.kt",
+      "bytes": 3132,
+      "sha256": "1a55a2abe75828075fbe44dc178bd23b0f5420fd1011f2bc937c793817b77aae",
+      "lines": 77,
+      "todo_count": 0,
+      "declared_types": [
+        "ExportedReportsStore"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/dao/ExternalFilterTipDao.kt",
+      "bytes": 652,
+      "sha256": "19b89322de52e81250759ae4220c450cb30730a04d3ffa14745fef97b5b83c21",
+      "lines": 20,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalFilterTipDao"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/dao/ExternalResultDao.kt",
+      "bytes": 612,
+      "sha256": "07afac4cf8c4bda49dbc642e9ab91a73bb2ce3d4fbb03d9d899582c65bd0ee7f",
+      "lines": 21,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalResultDao"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/dao/FilterTipDao.kt",
+      "bytes": 562,
+      "sha256": "051ddb8739b8ac7b07e3e37b852d04c8f35b5405163252f12b20636b76bbf7eb",
+      "lines": 20,
+      "todo_count": 0,
+      "declared_types": [
+        "FilterTipDao"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/dao/InternalResultDao.kt",
+      "bytes": 612,
+      "sha256": "03acfa7bcab5c6977f938627c5bf400445f095ac8265f82d2cd68d64e3c5e62e",
+      "lines": 21,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalResultDao"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/dao/RectangularResultDao.kt",
+      "bytes": 634,
+      "sha256": "de0b159daf8ef7c69a2bc54685e8413ef96be41a1f82dabc163997268aac2903",
+      "lines": 21,
+      "todo_count": 0,
+      "declared_types": [
+        "RectangularResultDao"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/dao/RoundResultDao.kt",
+      "bytes": 592,
+      "sha256": "b214706d69f9600bd5b7136760f0a2d8d81698a8dbd97778296bc9603dae41e4",
+      "lines": 21,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundResultDao"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/dao/SpeedDao.kt",
+      "bytes": 517,
+      "sha256": "c2f092e79de18b1eb688d6da43e6c8f46f938bc2fe6adcac17c77bc1ee8372b8",
+      "lines": 20,
+      "todo_count": 0,
+      "declared_types": [
+        "SpeedDao"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/entity/ExternalFilterTipEntity.kt",
+      "bytes": 276,
+      "sha256": "05e27ac1d513b3ecb944cff1de93925d149ef0ab3123f0ede2e82c4bd86398bd",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalFilterTipEntity"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/entity/ExternalResultEntity.kt",
+      "bytes": 867,
+      "sha256": "3624d71c0edff76085756e498c4a2c91efc25216cfca1dc99321af875141a5c6",
+      "lines": 33,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalResultEntity"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/entity/FilterTipEntity.kt",
+      "bytes": 260,
+      "sha256": "0151534d8ae13d48d2698655fe3ecdc9dcaebfd2bd57107147d58b566059ce36",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "FilterTipEntity"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/entity/InternalResultEntity.kt",
+      "bytes": 522,
+      "sha256": "0ed67f432c81feb0e73e37bc39245f68745e52692fd0350c01c44db58ebbf273",
+      "lines": 20,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalResultEntity"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/entity/RectangularResultEntity.kt",
+      "bytes": 533,
+      "sha256": "731027b5ba9e48710e048a2534c0b862d675120a048a3db0f4737b0ffc4357e5",
+      "lines": 21,
+      "todo_count": 0,
+      "declared_types": [
+        "RectangularResultEntity"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/entity/RoundResultEntity.kt",
+      "bytes": 460,
+      "sha256": "9601c1d77e9359b44861dbe1d64d795946d252c26d01daacbed3f3f68e6387ec",
+      "lines": 18,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundResultEntity"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/entity/SpeedCountEntity.kt",
+      "bytes": 263,
+      "sha256": "2b0b38094cf4caf995dc8aa2a54bd3950d3e7970f8153bfef1ab2ff1c0f861cd",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "SpeedCountEntity"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/local/migration/RoomMigrations.kt",
+      "bytes": 872,
+      "sha256": "fb1b107660c512e9c4cf90d1d0c6399d43ca6ac10c2847d560d6423dabc8ed81",
+      "lines": 25,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/CalculatorRepositoryImpl.kt",
+      "bytes": 1098,
+      "sha256": "f9e9397da6a3834fa8a22e6857894801241e3c0bcc85d62d85df67ec251246e6",
+      "lines": 30,
+      "todo_count": 0,
+      "declared_types": [
+        "CalculatorRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/ExportedReportRepositoryImpl.kt",
+      "bytes": 697,
+      "sha256": "9b6a00c115465ed979f45324a99d9b0a7a54712fab3e3a28dc456d34aa9f868f",
+      "lines": 14,
+      "todo_count": 0,
+      "declared_types": [
+        "ExportedReportRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/ExternalFilterTipRepositoryImpl.kt",
+      "bytes": 1131,
+      "sha256": "c21bd8c1bf4e6c3f36c415781711868c4d35b139af2c09528b388666d95814b9",
+      "lines": 31,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalFilterTipRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/ExternalResultHistoryRepositoryImpl.kt",
+      "bytes": 3382,
+      "sha256": "f0615b111d5bc43fdf78d774fffb0ce971f46a8456245b1a7817db1fe25a1b3c",
+      "lines": 100,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalResultHistoryRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/ExternalResultRepositoryImpl.kt",
+      "bytes": 749,
+      "sha256": "492aee8c541c7157c25a527c0970b42ec593087ecccb3be1527c9223bb9275d5",
+      "lines": 24,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalResultRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/FilterTipRepositoryImpl.kt",
+      "bytes": 1003,
+      "sha256": "57d90b6ea8110f526f10f827636352f8c1b9057585bee6e5a948259ecd2b2cb6",
+      "lines": 31,
+      "todo_count": 0,
+      "declared_types": [
+        "FilterTipRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/InternalResultHistoryRepositoryImpl.kt",
+      "bytes": 2030,
+      "sha256": "f4b23d110d138fb069766e3a38bf66888b6f3829fc72fa754b5002a82bebf934",
+      "lines": 65,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalResultHistoryRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/InternalResultRepositoryImpl.kt",
+      "bytes": 750,
+      "sha256": "399be6b6a632739831bdf63860806a0a3b13386fd4b3ba2bc3fd560543a9e861",
+      "lines": 24,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalResultRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/RectangularInputRepositoryImpl.kt",
+      "bytes": 757,
+      "sha256": "30a6e8947afca50ed0b22cbee99e082adfb351c27f3f0b0a33a6043be6ae3485",
+      "lines": 24,
+      "todo_count": 0,
+      "declared_types": [
+        "RectangularInputRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/RectangularResultHistoryRepositoryImpl.kt",
+      "bytes": 2435,
+      "sha256": "29aceddbacb10442b45e46aa322ce51d0bdeb56c1d4985fc4a9d4de1dd1ac76a",
+      "lines": 72,
+      "todo_count": 0,
+      "declared_types": [
+        "RectangularResultHistoryRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/RoundInputRepositoryImpl.kt",
+      "bytes": 716,
+      "sha256": "e3004d6a660f7c4f3fd7f5f0b15996b4a660c1d0451a1b90ed57a2fee2314c21",
+      "lines": 24,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundInputRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/RoundResultHistoryRepositoryImpl.kt",
+      "bytes": 2106,
+      "sha256": "e890655560d58f3702b2ca1f60d81afcc9f00b8339f5cefde3af22abb2cd96b0",
+      "lines": 66,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundResultHistoryRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/data/repository/SpeedCountRepositoryImpl.kt",
+      "bytes": 912,
+      "sha256": "41f92b2ce165ab4916556ee00db514705417be58198cbbc203ac2ff228bd4225",
+      "lines": 29,
+      "todo_count": 0,
+      "declared_types": [
+        "SpeedCountRepositoryImpl"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/di/DatabaseModule.kt",
+      "bytes": 4270,
+      "sha256": "349d9d0d77b77fba403f16545a9bc3ff55a6d32f87a05d34eeb97435862dfde8",
+      "lines": 92,
+      "todo_count": 0,
+      "declared_types": [
+        "DatabaseModule"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/di/ExportedReportModule.kt",
+      "bytes": 945,
+      "sha256": "e8a8e7134d25be2886817ed95bb0e338fda949250c34215cb918257bf40e1df4",
+      "lines": 29,
+      "todo_count": 0,
+      "declared_types": [
+        "ExportedReportModule"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/di/RepositoryModule.kt",
+      "bytes": 1810,
+      "sha256": "d56022b2cdb873db8e3a96d8cbee62165c2c1e341a596f3e9d733bfde693ef3c",
+      "lines": 52,
+      "todo_count": 0,
+      "declared_types": [
+        "RepositoryModule"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/di/UseCaseModule.kt",
+      "bytes": 17454,
+      "sha256": "1fbaf7588f29e3933a65cec3b539d84dc6502ad8b85716e11a7c45f67962fc9b",
+      "lines": 398,
+      "todo_count": 0,
+      "declared_types": [
+        "UseCaseModule"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/CalculatorError.kt",
+      "bytes": 396,
+      "sha256": "b2671b67e0ca79bebaa957fd274a15218b22163de4796075f0e7e38c92ad9e09",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "CalculatorError",
+        "DivisionByZero",
+        "InvalidExpression",
+        "TooManyDigits",
+        "InvalidStart",
+        "Syntax",
+        "Unknown"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/CalculatorResult.kt",
+      "bytes": 154,
+      "sha256": "bcf7b84a2a368a8189e4a6d854e81f3f225351290e0de8d3a46d3802d374707c",
+      "lines": 6,
+      "todo_count": 0,
+      "declared_types": [
+        "CalculatorResult"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/DiameterAnalysisResult.kt",
+      "bytes": 295,
+      "sha256": "febb29607e0523929695f999647c947c44651d96bf93ba463e407ededf4c2b19",
+      "lines": 9,
+      "todo_count": 0,
+      "declared_types": [
+        "DiameterAnalysisResult"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/ExternalFilterTip.kt",
+      "bytes": 128,
+      "sha256": "26262d7be5f286fa475fd6b6f8db983a39d01d47eee3fccb212f3e7c3260cc59",
+      "lines": 6,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalFilterTip"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/ExternalResultData.kt",
+      "bytes": 784,
+      "sha256": "4a054c3ffdc2d945647e8c7263fb0b58651d1d11e45d69300f9850422312e3b9",
+      "lines": 29,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalResultData"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/ExternalResultHistory.kt",
+      "bytes": 751,
+      "sha256": "32b4d83f7cf91b81cedbf3fac241cb895744cbff030bae337991c471eaf4ccd4",
+      "lines": 29,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalResultHistory"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/FilterTip.kt",
+      "bytes": 120,
+      "sha256": "ef5c5bf290f3dd6628428723d5121688a96415aef9a21ec78738168a181c3af7",
+      "lines": 6,
+      "todo_count": 0,
+      "declared_types": [
+        "FilterTip"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/InternalResultData.kt",
+      "bytes": 331,
+      "sha256": "e578ce6ca8201b26f8295f327d50225562bc46b330fcd6ad40a21227287fd114",
+      "lines": 14,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalResultData"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/InternalResultHistory.kt",
+      "bytes": 383,
+      "sha256": "59debbd26682275bcf200af46c3088f02d0640222b0f37ada9e7364927e1866f",
+      "lines": 16,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalResultHistory"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/MeasurementInput.kt",
+      "bytes": 126,
+      "sha256": "db0714986aa793dd0704f5fc4fa150d0f091728107221b366ed884a07c5042ae",
+      "lines": 3,
+      "todo_count": 0,
+      "declared_types": [
+        "MeasurementInput"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/MeasurementResult.kt",
+      "bytes": 339,
+      "sha256": "52ac10403115a23f7c1b8d694e9053df2e2fcda810c97e9592a09ade922af770",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "MeasurementResult"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/OtherResult.kt",
+      "bytes": 307,
+      "sha256": "9c3bc59fbc2db7aadc3f2ff74c2beab44ea4c37bf2a3b0fcdc9e049bdaa57fbc",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": [
+        "OtherResult"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/RectangularInputData.kt",
+      "bytes": 437,
+      "sha256": "f4c544f3f1d1cf7796a31a9a96f198e035bacf514482d4ced1ad56d11fcbf896",
+      "lines": 15,
+      "todo_count": 0,
+      "declared_types": [
+        "RectangularInputData"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/RectangularResultHistory.kt",
+      "bytes": 389,
+      "sha256": "a7614f9bc3acd7cc2bc797b60e8ce60a48ff41636fbb6ee193a549c7aa07a40e",
+      "lines": 16,
+      "todo_count": 0,
+      "declared_types": [
+        "RectangularResultHistory"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/ReportData.kt",
+      "bytes": 337,
+      "sha256": "f101230766f6f7244ba1812e91a3cf58305249f771da5671974d1ad2741a87ed",
+      "lines": 14,
+      "todo_count": 0,
+      "declared_types": [
+        "ReportData"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/RoundInputData.kt",
+      "bytes": 435,
+      "sha256": "602f7c1909cca4eae42c9c8723a417fedf7a1e571e64edbe60c63babfc6de82f",
+      "lines": 15,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundInputData"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/RoundResultHistory.kt",
+      "bytes": 355,
+      "sha256": "797ee192cec49a9ae308264eea9b1f0861533d8cb460f8146feb35f8ac890536",
+      "lines": 15,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundResultHistory"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/RoundSectionResult.kt",
+      "bytes": 349,
+      "sha256": "10ac4bf32fe3911b7f08632e64c7bfba9825b9410156d38c9f1fe909955c35a3",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundSectionResult"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/SectionHistoryItem.kt",
+      "bytes": 425,
+      "sha256": "08f28e0769fa3e4f6d97d51c7dce50d2d94136a0884c56dcab8aada89c812934",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": [
+        "SectionHistoryItem",
+        "Round",
+        "Rectangular"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/SpeedCount.kt",
+      "bytes": 123,
+      "sha256": "16596f1dbb2a5365c87929e17f795885ea64ad3ee52eeb5e17c3c481ceab13bf",
+      "lines": 6,
+      "todo_count": 0,
+      "declared_types": [
+        "SpeedCount"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/model/ValidationResult.kt",
+      "bytes": 214,
+      "sha256": "07c316d3ed5a9b5688b19a851b278672c9eb051107fea9ba486fc71ad81ee062",
+      "lines": 7,
+      "todo_count": 0,
+      "declared_types": [
+        "ValidationResult",
+        "Valid",
+        "MissingSpeeds",
+        "MissingTips"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/CalculatorRepository.kt",
+      "bytes": 217,
+      "sha256": "0d51c6573f810e0c7cb5876cb0bc1ecca0453f4ac4fb074dfe1e4b4dcb59ffb5",
+      "lines": 7,
+      "todo_count": 0,
+      "declared_types": [
+        "CalculatorRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/ExportedReportRepository.kt",
+      "bytes": 304,
+      "sha256": "0c919c7c368228cc79130a6b1ab1a4f7e25674f40cbbc058ce38a284dd172f5a",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "ExportedReportRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/ExternalFilterTipRepository.kt",
+      "bytes": 405,
+      "sha256": "90a038150b9cc62e280c1a7757c5a8e761ca3dbed508a2c1f138f47cf4b4bd8e",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalFilterTipRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/ExternalResultHistoryRepository.kt",
+      "bytes": 405,
+      "sha256": "ce17a1a213b2e71afe419025c9087ba76bc764e54c844b217cc1bc582266a058",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalResultHistoryRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/ExternalResultRepository.kt",
+      "bytes": 321,
+      "sha256": "3a3780ea600be0e83563c2ed4a2fbffca91c63d68fc375191e9de6d6431032a5",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalResultRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/FilterTipRepository.kt",
+      "bytes": 349,
+      "sha256": "d646e93d1ee6f6e4830098043a87f5137a5702655c7c06a924469576774597e4",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "FilterTipRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/InternalResultHistoryRepository.kt",
+      "bytes": 405,
+      "sha256": "69784e2c03e8e9e63d7839d7f957f2adf0c7ecefd4d51f73fb8d2a73085c6aac",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalResultHistoryRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/InternalResultRepository.kt",
+      "bytes": 320,
+      "sha256": "afc2d02c8ec1e0f8e70f3ee710c5dccdb86d626a878b800b58cc599f2955850c",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalResultRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/RectangularInputRepository.kt",
+      "bytes": 327,
+      "sha256": "ff5a782097fe74711908361336a59885d6c716fa8021ab3b171152df440a0844",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "RectangularInputRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/RectangularResultHistoryRepository.kt",
+      "bytes": 421,
+      "sha256": "8df3ad0870fceade9d3d0903fb35611675349dd3200f05ac4d73610e90a47514",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "RectangularResultHistoryRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/ReportDataRepository.kt",
+      "bytes": 333,
+      "sha256": "96afbe10834c9815f221dfc499e15b3747081b40c548de3fe5c26654f8ef36ea",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "ReportDataRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/RoundInputRepository.kt",
+      "bytes": 303,
+      "sha256": "a5d416cdc1e8547f33ff4e521317a94394ed51e9bccf1fbfa9f0c8379dbb6f3c",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundInputRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/RoundResultHistoryRepository.kt",
+      "bytes": 391,
+      "sha256": "b655effc56134efd1baa75491705ce1637f8a56b5915e71636d4323a2d5c66ab",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundResultHistoryRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/repository/SpeedCountRepository.kt",
+      "bytes": 302,
+      "sha256": "0f29c14c9c6d5bd0d59b3cd98aaea939cfafb8e587d39604035234d528e4e7b4",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "SpeedCountRepository"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/calculator/EvaluateExpressionUseCase.kt",
+      "bytes": 356,
+      "sha256": "ea1b813892c90b745b59be63eae045727887560bc32ce30832bc30c3f9445a93",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "EvaluateExpressionUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/common/CalculationCommon.kt",
+      "bytes": 1364,
+      "sha256": "ed19353c599383d72ef2f386fe294a00ecab9c63501d5955ba926814015e1924",
+      "lines": 42,
+      "todo_count": 0,
+      "declared_types": [
+        "CalculationCommon"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/export_excel/AddExportedReportUseCase.kt",
+      "bytes": 311,
+      "sha256": "2c68518fb9e46a5224a612b20153940b0b174e6ce366358c80fb59de80859520",
+      "lines": 7,
+      "todo_count": 0,
+      "declared_types": [
+        "AddExportedReportUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/export_excel/ExportExternalResultToExcelUseCase.kt",
+      "bytes": 395,
+      "sha256": "9d26f13150d5b1ff16e941fa6e6cd5cec9419359c9edc67b251a5aef0b0a0bd6",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "ExportExternalResultToExcelUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/export_excel/ExternalExcelExporter.kt",
+      "bytes": 5354,
+      "sha256": "200b35aa812e438c548ca1861bf243e4d16fbe65f7862de884817808eddafeb7",
+      "lines": 129,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalExcelExporter"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/export_excel/GetExportedReportsUseCase.kt",
+      "bytes": 305,
+      "sha256": "131b3d025373208ae2f164a7d86eeee28d42c571c677653dc579d76365951d15",
+      "lines": 7,
+      "todo_count": 0,
+      "declared_types": [
+        "GetExportedReportsUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/export_excel/InvalidateExportedReportsUseCase.kt",
+      "bytes": 359,
+      "sha256": "830d0e8d563528f9cccba3912b85582d70f277b56db62cb0d193c53b649dfa36",
+      "lines": 8,
+      "todo_count": 0,
+      "declared_types": [
+        "InvalidateExportedReportsUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/export_excel/RemoveExportedReportUseCase.kt",
+      "bytes": 317,
+      "sha256": "b681855a4c8784cb08857cdf42f3209c07204a9e88011e085ae10954dcacd853",
+      "lines": 7,
+      "todo_count": 0,
+      "declared_types": [
+        "RemoveExportedReportUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_calc/ExternalCalculationUseCase.kt",
+      "bytes": 6632,
+      "sha256": "e253f5a8de90c5d33b5b145d30e9987295f4ed0a12c7047f42e5b75324064687",
+      "lines": 203,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalCalculationUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_filter/DeleteExternalTipUseCase.kt",
+      "bytes": 423,
+      "sha256": "03c37ce0596b793dfc98a68a78a98cbd4e2c6ae9d42835b144a5b5ce41675646",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "DeleteExternalTipUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_filter/GetExternalTipsSyncUseCase.kt",
+      "bytes": 435,
+      "sha256": "0d34ab461a3bfb088ca44f9c84a997b1eb6f09ee095af660486a2673e7cb7849",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "GetExternalTipsSyncUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_filter/GetExternalTipsUseCase.kt",
+      "bytes": 305,
+      "sha256": "01d42321e3000c36665db265dc5680871f4abe471f37deb9c84c1ad716db9dc5",
+      "lines": 9,
+      "todo_count": 0,
+      "declared_types": [
+        "GetExternalTipsUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_filter/InsertExternalTipUseCase.kt",
+      "bytes": 423,
+      "sha256": "708ee60c3d42d8fdac24c78661c344671f818f1e08a595f504b74a4af2199a0e",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "InsertExternalTipUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_filter/ValidateExternalCalculationUseCase.kt",
+      "bytes": 840,
+      "sha256": "0213d2e564a6d75760a10a18373fb5771061c8fbcc5ed6b466bb42577e568445",
+      "lines": 22,
+      "todo_count": 0,
+      "declared_types": [
+        "ValidateExternalCalculationUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_result/ClearExternalResultUseCase.kt",
+      "bytes": 315,
+      "sha256": "1c8ee08771b7930e5a8b91928a974c0990cb626d198b6940203e82de9a43695f",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "ClearExternalResultUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_result/GetExternalResultUseCase.kt",
+      "bytes": 467,
+      "sha256": "eb0975c23206f5af3fd170a5ad97870418742393637c187ac007417fad594e37",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": [
+        "GetExternalResultUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_result/SetExternalResultUseCase.kt",
+      "bytes": 415,
+      "sha256": "03c9e5c179ab8b61be1e500c6613ced64a47bf9f67bcbc35adb88e15445fd383",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "SetExternalResultUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_result/external_result_history/DeleteAllExternalResultHistoryUseCase.kt",
+      "bytes": 376,
+      "sha256": "dbb3726a13223d2e93371cf0ca91a46e3705c44ec0758619948d47e16ebb98be",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "DeleteAllExternalResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_result/external_result_history/DeleteExternalResultHistoryUseCase.kt",
+      "bytes": 479,
+      "sha256": "c9de35b1bf0835489a25e1847ad0e60b562d15901a5ca80a8c663c7c1b4f4c1b",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "DeleteExternalResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_result/external_result_history/GetExternalResultHistoryUseCase.kt",
+      "bytes": 514,
+      "sha256": "b687fb2729b8835b999a20f8a3e584e3bd20fa6033dbc57e90d28842b94d96d4",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": [
+        "GetExternalResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/external/external_result/external_result_history/InsertExternalResultHistoryUseCase.kt",
+      "bytes": 479,
+      "sha256": "09114d30f2b35bbf6fd085ef58204760430d34817e69e99e707484cfa058e032",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "InsertExternalResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_calc/InternalCalculationUseCase.kt",
+      "bytes": 815,
+      "sha256": "cd39cd68d496865d83549e8e821c4dc90579f95c25031758465c5f2ad628bbc4",
+      "lines": 28,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalCalculationUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_filter/DeleteFilterTipUseCase.kt",
+      "bytes": 375,
+      "sha256": "932b2f6a3b1c40e4bd0def563ceb4b1cc54c1a6cb563abb2644d9d448884b6e4",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "DeleteFilterTipUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_filter/GetFilterTipsSyncUseCase.kt",
+      "bytes": 295,
+      "sha256": "7fb8f34d9cddfbeaa06bb4ee1c963378329d182ecd682c066d8fe44ce656adf3",
+      "lines": 9,
+      "todo_count": 0,
+      "declared_types": [
+        "GetFilterTipsSyncUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_filter/GetFilterTipsUseCase.kt",
+      "bytes": 287,
+      "sha256": "05648592ad869d9b033e1a2142b991bdee78c8594ed6e102dd8abcf81bfcbbad",
+      "lines": 9,
+      "todo_count": 0,
+      "declared_types": [
+        "GetFilterTipsUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_filter/InsertFilterTipUseCase.kt",
+      "bytes": 375,
+      "sha256": "1d07defdf04b78c956cca2defcc0cf08813b25ae364de3639c857ea1423b12cd",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "InsertFilterTipUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_filter/ValidateInternalCalculationUseCase.kt",
+      "bytes": 834,
+      "sha256": "9ffcbef3e98e638c14c6691d9c9e557d9bff08d7a28c77fd9ee45166cdf985bf",
+      "lines": 22,
+      "todo_count": 0,
+      "declared_types": [
+        "ValidateInternalCalculationUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_result/ClearInternalResultUseCase.kt",
+      "bytes": 316,
+      "sha256": "1532735091827478c6459a3381bbf2f0d61f8e02fb1fc958720f62832c26a018",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "ClearInternalResultUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_result/GetInternalResultUseCase.kt",
+      "bytes": 468,
+      "sha256": "1582f4eabc072cc9209f51044258964d3aa8cd5c7c21f2acb6e538287e5f05ce",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": [
+        "GetInternalResultUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_result/SetInternalResultUseCase.kt",
+      "bytes": 416,
+      "sha256": "fd3914dcb29313798d76a104463395c78883a4b973067a8a4d53cfc570664948",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "SetInternalResultUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_result/internal_result_history/DeleteAllInternalResultHistoryUseCase.kt",
+      "bytes": 377,
+      "sha256": "ba97d58fedb987a5be5e808679bb34097f7e9dcbc72a07e9d32b9232c971e1f1",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "DeleteAllInternalResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_result/internal_result_history/DeleteInternalResultHistoryUseCase.kt",
+      "bytes": 478,
+      "sha256": "63a7d116a69ba1c7a94e283ca81471290aebf7e91647fe8dbc9e141cb4e83bcf",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "DeleteInternalResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_result/internal_result_history/GetInternalResultHistoryUseCase.kt",
+      "bytes": 514,
+      "sha256": "c4b90a4036bbed7a5e5f7ccfccc2b73ae6f633e6fabd86fba23c27a7f11ebd57",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": [
+        "GetInternalResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/internal/internal_result/internal_result_history/InsertInternalResultHistoryUseCase.kt",
+      "bytes": 478,
+      "sha256": "7ed9a0b031ae3eb2afcad77e149716331c5ea8a44bfe08e806518c0009e4875c",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "InsertInternalResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/rectangular/CalculateMeasurementPointsUseCase.kt",
+      "bytes": 1596,
+      "sha256": "45ea158b089bb14f7f4da62690658bd77bf681473f53079b8518945395ba7414",
+      "lines": 47,
+      "todo_count": 0,
+      "declared_types": [
+        "CalculateMeasurementPointsUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/rectangular/history/ClearRectangularHistoryUseCase.kt",
+      "bytes": 365,
+      "sha256": "2fbca3df6f8115dbce1539a42cf7390b4bd0261cad0a45b539867cbb5cb23d39",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "ClearRectangularHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/rectangular/history/DeleteRectangularResultHistoryUseCase.kt",
+      "bytes": 483,
+      "sha256": "92dc75012867f271bc5bb93ca5cdd05ebe1b8f4a5afd5898b7dcee3cd97b0fd7",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "DeleteRectangularResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/rectangular/history/GetRectangularHistoryFlowUseCase.kt",
+      "bytes": 517,
+      "sha256": "6726b0476ed0af12216db06f3aed5c246368c1fcd4844be561b1c59fc08787fc",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": [
+        "GetRectangularHistoryFlowUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/rectangular/history/InsertRectangularResultHistoryUseCase.kt",
+      "bytes": 483,
+      "sha256": "2d7697c3403b108dcbf5ec53710c3d6f2237c32fef1d7143e80ce6b30163c498",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "InsertRectangularResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/rectangular/result/ClearRectangularInputUseCase.kt",
+      "bytes": 334,
+      "sha256": "d63ff824ee6f9f9c1ff4b625cfe76a2d554f7f9578273e0c859649d31e7c250b",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "ClearRectangularInputUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/rectangular/result/GetRectangularInputUseCase.kt",
+      "bytes": 489,
+      "sha256": "3103101540a894ce0782f4952eb2ba505ef26b689de2c54d83f4269a7d38be3b",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": [
+        "GetRectangularInputUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/rectangular/result/SetRectangularInputUseCase.kt",
+      "bytes": 437,
+      "sha256": "989ea572c44e57f0dd44636e2e81916e9b43756c315061bf8f4927a1d4789692",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "SetRectangularInputUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/round/CalculateRoundSectionUseCase.kt",
+      "bytes": 1154,
+      "sha256": "173b5eb9b0076c1d31602af125578ebb9e5a67e920c534603a269444e9eae7ff",
+      "lines": 42,
+      "todo_count": 0,
+      "declared_types": [
+        "CalculateRoundSectionUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/round/history/DeleteAllRoundResultHistoryUseCase.kt",
+      "bytes": 351,
+      "sha256": "8f3a48e350039a9c2d5dc4a4c8d16cb8d3adbbf6eff5655f2b6cf16c6ff9088c",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "DeleteAllRoundResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/round/history/DeleteRoundResultHistoryUseCase.kt",
+      "bytes": 447,
+      "sha256": "dfe4263e48ad00e34971fc65610ecdb5a79073a87818b256c899673c864aac71",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "DeleteRoundResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/round/history/GetRoundResultHistoryUseCase.kt",
+      "bytes": 483,
+      "sha256": "7aed2ff4884c236a22ddec7c20ba2318b955845dec8c19d848aac1cd6a77f043",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": [
+        "GetRoundResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/round/history/InsertRoundResultHistoryUseCase.kt",
+      "bytes": 447,
+      "sha256": "d634860fcac6ddf2a01a14cadd6ec11157648737db86ff3cf33846af39a9434c",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "InsertRoundResultHistoryUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/round/result/ClearRoundInputUseCase.kt",
+      "bytes": 303,
+      "sha256": "ea6c11c0bbe0f40e179251fd55ef945c746a8e57759e5c70bab962594d07c175",
+      "lines": 9,
+      "todo_count": 0,
+      "declared_types": [
+        "ClearRoundInputUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/round/result/GetRoundInputUseCase.kt",
+      "bytes": 446,
+      "sha256": "d04d3f6c7cc7f38bc56a1d1cf925ffe91b771d6c08d0979e6193aa0d8abe97ad",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "GetRoundInputUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/measurement_check/round/result/SetRoundInputUseCase.kt",
+      "bytes": 395,
+      "sha256": "85fa1bac0035aa45ccd78033f828c30364f7632d8fb785cd5eded24048b39191",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "SetRoundInputUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/speed_count/DeleteSpeedUseCase.kt",
+      "bytes": 293,
+      "sha256": "d0a98d7e774d24b8a9c322e87ff76b69691918968d0e498a6d79c9cc7ec64c48",
+      "lines": 9,
+      "todo_count": 0,
+      "declared_types": [
+        "DeleteSpeedUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/speed_count/GetSpeedUseCase.kt",
+      "bytes": 366,
+      "sha256": "7841d327098ff4504e2bfb3c595b3d2c2d74cdf7f5e094d21efc28b91e22cf67",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "GetSpeedUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/speed_count/InsertSpeedUseCase.kt",
+      "bytes": 374,
+      "sha256": "cea431c3c0b091ca294f83a7eff6dd173c4a500c1ad9ccf67919966ff99ae79c",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": [
+        "InsertSpeedUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/domain/usecase/speed_count/UpdateSpeedUseCase.kt",
+      "bytes": 379,
+      "sha256": "b8cd1e4879e61f5b62104456b52883b68ab9f32978e5fa3479a8681fdcbdfa68",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": [
+        "UpdateSpeedUseCase"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/AppScaffold.kt",
+      "bytes": 2109,
+      "sha256": "9ea6b68e2a694c95cdc33e29cbe712198e0981b3eac35973a5c82be46ebadc0f",
+      "lines": 62,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/CalculatorComponentScreen.kt",
+      "bytes": 5342,
+      "sha256": "899434138a4372511081c85cb7c77b4ae6aceef7b2bc19babbd086c3c5cf4fa3",
+      "lines": 160,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/CustomAlertDialog.kt",
+      "bytes": 1584,
+      "sha256": "35879752270912225b61fc1773cc07a7cc1eb83120cd9bbf6a235b94f4f08032",
+      "lines": 55,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/CustomBackground.kt",
+      "bytes": 2092,
+      "sha256": "352345406bead28a93ece9bbffe0e94860072fb6bde2455bb2221d9940daaaf5",
+      "lines": 68,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/CustomButton.kt",
+      "bytes": 5197,
+      "sha256": "049162c00c5fc25175507dd15496c2d6c99d654f0f8ec57420df609b732b666f",
+      "lines": 168,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/CustomDropDownMenu.kt",
+      "bytes": 4879,
+      "sha256": "c30ea932d94e34446607e40c0ad471979cad8fc1ff2829c3032be08443116cf5",
+      "lines": 122,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/CustomGradientButton.kt",
+      "bytes": 4181,
+      "sha256": "8ccf683aea0771198fad531b34137c5af42dea8a49de02b236a3ce01667803d2",
+      "lines": 118,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/CustomStyledBox.kt",
+      "bytes": 23439,
+      "sha256": "7eaf8de7464c02d104ed4cc1fd0d38256817bdf4b191f23abcd96ae4ed4c710e",
+      "lines": 672,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/HistoryCard.kt",
+      "bytes": 3796,
+      "sha256": "7eebc116fb7865d25f459b472cb19186207b8150ddae41a5844719e8695b8d11",
+      "lines": 75,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/InnerShadow.kt",
+      "bytes": 1763,
+      "sha256": "1161b9076fba1f899fc3f80b9892a6a532e3dd30b7c8e47d4a64492bafaa5e28",
+      "lines": 56,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/InputFields.kt",
+      "bytes": 1271,
+      "sha256": "44b34c6ac1e498d611fdf4d4ccc852dcc28e24af1e6ae6d3c0becb615a2c8d32",
+      "lines": 45,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/ResultText.kt",
+      "bytes": 840,
+      "sha256": "b7947d705917968a1b1a7b5e0cbde93710d154843b2490bfd0b4c31eb5274877",
+      "lines": 26,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/ShadowedCard.kt",
+      "bytes": 2743,
+      "sha256": "485d3355f9c308f6580e4ac7c2d4b2a474ca89dad68caf60841011f8ab9806c6",
+      "lines": 71,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/SlantedBottomBar.kt",
+      "bytes": 5874,
+      "sha256": "196634f120f5bacd2166db3d7516794f8194188aea0bec37d12430c52825078c",
+      "lines": 176,
+      "todo_count": 0,
+      "declared_types": [
+        "BottomBarIcon",
+        "ResourceIcon",
+        "PainterIcon"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/TopBar.kt",
+      "bytes": 2819,
+      "sha256": "c4ad7bf1f9e78a0211b959e49a6745832638be0b3dfc4e86686b5ba12d980463",
+      "lines": 97,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/components/TopBarForExternalInternalScreen.kt",
+      "bytes": 3966,
+      "sha256": "97cc4770b110bce78d4f039fae6cc386552032c66f62db69fff73de0e838b536",
+      "lines": 118,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/core/App.kt",
+      "bytes": 356,
+      "sha256": "a4dc99d495f2fed7b6b3c83516f11672ea7d0783399636c1dd934ca457c5629e",
+      "lines": 14,
+      "todo_count": 0,
+      "declared_types": [
+        "App"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/core/CalcApp.kt",
+      "bytes": 1220,
+      "sha256": "d38318a21808660a64a596513b07126ff1831e6fe97c721780e10e93212e2fe7",
+      "lines": 36,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/core/MainActivity.kt",
+      "bytes": 846,
+      "sha256": "c953d053896e507e88a928fb7cee693f987bd0006f80ed032129039e3c8941de",
+      "lines": 31,
+      "todo_count": 0,
+      "declared_types": [
+        "MainActivity"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/navigation/AppNavigation.kt",
+      "bytes": 8062,
+      "sha256": "09bbc2e5f4f849aca7adce535b1b320f204351d36bfddb8c5a649cc88ddee95e",
+      "lines": 159,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/navigation/Screen.kt",
+      "bytes": 1034,
+      "sha256": "38bfdc381eb5efafb882febc44820b97eee281108ea32047930d03d77d48b90e",
+      "lines": 22,
+      "todo_count": 0,
+      "declared_types": [
+        "Screen",
+        "Main",
+        "ExternalCalc",
+        "InternalCalc",
+        "ExternalResult",
+        "InternalResult",
+        "History",
+        "Settings",
+        "Calculator",
+        "SpeedCount",
+        "InternalFilterCalc",
+        "ExternalFilterCalc",
+        "UsedDocuments",
+        "GOST17",
+        "SectionTypeSelection",
+        "RectangularSection",
+        "RoundSection",
+        "RoundResult",
+        "RectangularResult"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/theme/Color.kt",
+      "bytes": 304,
+      "sha256": "556571e44053417fd3a1bc2c7bb08a507946ba6a7b852608527e0dca282b6cf7",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/theme/Font.kt",
+      "bytes": 1479,
+      "sha256": "98a267e3b1d452528ade78080391a74f2880f19cffe9704cb97307c4b5ca2f43",
+      "lines": 36,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/theme/Theme.kt",
+      "bytes": 1645,
+      "sha256": "bad4b24ff71cda377df21324ea6aa06451e26320c4e78b4a5eb7048bb49d34bd",
+      "lines": 56,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/theme/Type.kt",
+      "bytes": 3008,
+      "sha256": "5df06010289b45544be361290ccabd39f7c1672ef21902da7ee34832d4d12207",
+      "lines": 109,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/calculator_screen/CalculatorScreen.kt",
+      "bytes": 7607,
+      "sha256": "15057e4756c52a31482507ab9002d0a998e77db4201666d3c292c36d389de709",
+      "lines": 198,
+      "todo_count": 1,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/external_screen/ExternalCalcScreen.kt",
+      "bytes": 14927,
+      "sha256": "386b8df56b13223e44185385abda912d4d2864dda957c499e2eccda82011240c",
+      "lines": 302,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/external_screen/external_calc/ExternalFilterCalcScreen.kt",
+      "bytes": 6364,
+      "sha256": "b6466a9e5d6ddacd3d63f423eba31f14795cebe4910a9d4f3481f9da2a983746",
+      "lines": 147,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/external_screen/external_result/ExternalResultScreen.kt",
+      "bytes": 8043,
+      "sha256": "dc9264b0b5d48f8bc9e6c2365f9eb520e3e7043da1b970a9b656417686b2a20c",
+      "lines": 164,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/external_screen/model/InputFieldState.kt",
+      "bytes": 301,
+      "sha256": "1598b0cced4d946ed54f22745aadedaaaaa7e4797f28e0f11644f8906e600df4",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "InputFieldState"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/history_screen/HistoryScreen.kt",
+      "bytes": 3823,
+      "sha256": "7f30bb61e05d965a21455a766a18d54eb25b853e8e0cd8b5b1bdfd4cb52b63d1",
+      "lines": 91,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/history_screen/model/UnifiedHistoryItem.kt",
+      "bytes": 466,
+      "sha256": "66ba0ec1c80f53e927477f6e4b22806d71edb532d5332b00a857d7e35c785f94",
+      "lines": 15,
+      "todo_count": 0,
+      "declared_types": [
+        "HistoryType",
+        "UnifiedHistoryItem"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/internal_screen/InternalCalcScreen.kt",
+      "bytes": 13219,
+      "sha256": "8222f0b9448e1db37b35b9c366dbe4f33b4fa9456290c5b847aedbc3e53df077",
+      "lines": 279,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/internal_screen/internal_calc/InternalFilterCalcScreen.kt",
+      "bytes": 8127,
+      "sha256": "76db9e6fee1a17a679771c0bb437c3432191573c0f4d0032d28a2da30027402c",
+      "lines": 190,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/internal_screen/internal_result/InternalResultScreen.kt",
+      "bytes": 6083,
+      "sha256": "908ee2ae161d7edf656a82dad7c2898ce527da46098c468e47ae567ad2452731",
+      "lines": 134,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/internal_screen/model/InputFieldState.kt",
+      "bytes": 301,
+      "sha256": "4e28e3b783c2585c1115fa759a256d1b3664e255f047902b54641ab737d7fd0d",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": [
+        "InputFieldState"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/main_screen/MainScreen.kt",
+      "bytes": 3215,
+      "sha256": "571da4794665d833cde44d9ab304f0835eee955d8c663dfd983081311e9ff91f",
+      "lines": 94,
+      "todo_count": 1,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/measurement_check/SectionTypeSelectionScreen.kt",
+      "bytes": 11576,
+      "sha256": "459796f3f228013d5fa8a13ea3ea456762f3727ca597c6b3ad978db5e5df840e",
+      "lines": 231,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/measurement_check/rectangular/MeasurementRectangularScreen.kt",
+      "bytes": 4693,
+      "sha256": "1c69d371dcc07009337178f437185d2412a0fed4d53c598827458dcaee43e8b6",
+      "lines": 118,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/measurement_check/rectangular/result/RectangularResultScreen.kt",
+      "bytes": 5417,
+      "sha256": "a63b6ffb613b16b7a37077791a85c7a8dc31fd87efef2231d9ddb7d754942a37",
+      "lines": 121,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/measurement_check/round/MeasurementRoundScreen.kt",
+      "bytes": 4199,
+      "sha256": "f1df658bd7a52691569330421ae8ea9c37c4ea68cd18cd97840370218c7a8656",
+      "lines": 107,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/measurement_check/round/result/MeasurementRoundResultScreen.kt",
+      "bytes": 5237,
+      "sha256": "8ad6e5dfe1ea3059c6c4f27019c800e6233c81912642c28af966483f309b3cdb",
+      "lines": 118,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/settings_screen/SettingsScreen.kt",
+      "bytes": 4135,
+      "sha256": "98ddec5b78bf8062be753370379ee0515b915afe98db43e5c280f89caf6b0b5e",
+      "lines": 111,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/speed_screen/SpeedCountScreen.kt",
+      "bytes": 2619,
+      "sha256": "8acc9f9920edf4857240ea572a708cd3634afe74780b4e823d67e3b666464d47",
+      "lines": 65,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/used_documents/UsedDocumentsScreen.kt",
+      "bytes": 1518,
+      "sha256": "c9976c3f978e57db5ebd6b135d55c4f2e9aecd618bcf9e2750154cb1d29a6fdb",
+      "lines": 45,
+      "todo_count": 1,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/ui/used_documents/gost_17/GOST17Screen.kt",
+      "bytes": 3594,
+      "sha256": "25d8bdeedd6219ed4f75d8226ecc0e5b9421f40577d4899ceb147c5cea66610b",
+      "lines": 94,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/calculator_screen/CalculatorViewModel.kt",
+      "bytes": 4577,
+      "sha256": "b1db37ed3ae014943dd62861eadb0b6c839d7ea3672c6dbfffbadf039de72433",
+      "lines": 140,
+      "todo_count": 0,
+      "declared_types": [
+        "CalculatorViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/external_screen/ExternalFilterViewModel.kt",
+      "bytes": 3319,
+      "sha256": "ecef3f711ffe7b41f1173beabef2efd9a0603c6cd95ec5db151d9616388f4220",
+      "lines": 78,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalFilterViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/external_screen/external_calc_screen/ExternalCalcViewModel.kt",
+      "bytes": 3077,
+      "sha256": "b26ff82136e07fdffb4d63cc0568a230c2a48b84041e1e4037d5ea2813339d12",
+      "lines": 80,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalCalcViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/external_screen/external_result_screen/ExternalResultViewModel.kt",
+      "bytes": 2497,
+      "sha256": "e09c06f302460f4aff83451f1406c8cf8150b57a0bc07f89c240ce384bf8e903",
+      "lines": 64,
+      "todo_count": 0,
+      "declared_types": [
+        "ExternalResultViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/history_screen/HistoryViewModel.kt",
+      "bytes": 2834,
+      "sha256": "81f000c2892230991c622e8119f5fc5567cf0a4d1001db751adb951ba3eb151c",
+      "lines": 59,
+      "todo_count": 0,
+      "declared_types": [
+        "HistoryViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/internal_screen/InternalFilterViewModel.kt",
+      "bytes": 3251,
+      "sha256": "294f3798cb3069153922a155d2cbb4db11341a4109c85c5da0a737f19c637e4f",
+      "lines": 78,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalFilterViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/internal_screen/internal_calc_screen/InternalCalcViewModel.kt",
+      "bytes": 5072,
+      "sha256": "a7c9e101acbac273eeec14a96b78aeee5d73d24a52568e847cfdf719abb2a009",
+      "lines": 128,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalCalcViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/internal_screen/internal_result_screen/InternalResultViewModel.kt",
+      "bytes": 1971,
+      "sha256": "cf2089987c08956e94bb0eadff3c7b8e361d18b1f5f4a63402e60726021794a1",
+      "lines": 51,
+      "todo_count": 0,
+      "declared_types": [
+        "InternalResultViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/measurement_check/SectionTypeSelectionViewModel.kt",
+      "bytes": 2284,
+      "sha256": "b511a8c19bc2acd6f80099a7a323f9e95c4401bcc53083aa8b4c4d2b2e4a9f1c",
+      "lines": 51,
+      "todo_count": 0,
+      "declared_types": [
+        "SectionTypeSelectionViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/measurement_check/rectangular/RectangularSectionViewModel.kt",
+      "bytes": 1968,
+      "sha256": "97b20f5b3a311b434022e89d11ad93492419f48fdc79ba9d557a69088db4cae5",
+      "lines": 50,
+      "todo_count": 0,
+      "declared_types": [
+        "RectangularSectionViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/measurement_check/rectangular/result/RectangularResultViewModel.kt",
+      "bytes": 2542,
+      "sha256": "d83d604441afed9da347a6160de0275fe45d067ae56b2a8a4ed5ef66306c2634",
+      "lines": 66,
+      "todo_count": 0,
+      "declared_types": [
+        "RectangularResultViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/measurement_check/round/RoundSectionViewModel.kt",
+      "bytes": 1724,
+      "sha256": "d802efb7f0b9299c8b785f52f7070bce1a24a3b7bfaa551529f12e189cbfe86a",
+      "lines": 48,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundSectionViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/measurement_check/round/result/RoundResultViewModel.kt",
+      "bytes": 2394,
+      "sha256": "cb68fcb79020a60662475cfdb5b4eba0a3f6291a0baa816f71d45f5973157af3",
+      "lines": 65,
+      "todo_count": 0,
+      "declared_types": [
+        "RoundResultViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/settings_screen/SettingsViewModel.kt",
+      "bytes": 2420,
+      "sha256": "6c497f26277193cd74b8cd648a2a7335295e4d5f724b80ca5021cdaa43b1f9a2",
+      "lines": 65,
+      "todo_count": 0,
+      "declared_types": [
+        "SettingsViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/speed_count/SpeedCountViewModel.kt",
+      "bytes": 2569,
+      "sha256": "ca3964bb5d13b46a89a7cd4a181edae7c4741967cda930e98a9924f5b641973a",
+      "lines": 82,
+      "todo_count": 0,
+      "declared_types": [
+        "SpeedCountViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/presentation/view_model/used_documents/gost_17/GOST17ViewModel.kt",
+      "bytes": 584,
+      "sha256": "77f8e40bd510c0763212f08704f9e58ecdfe22c612d51eec9c214bc94bedf5d0",
+      "lines": 15,
+      "todo_count": 0,
+      "declared_types": [
+        "GOST17ViewModel"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/testing_preview/TestingPreview.kt",
+      "bytes": 5652,
+      "sha256": "68df0498a18ca1de59d81f0f7d2a71e2fcde40f7f3ff35dafea14f8a4280839f",
+      "lines": 169,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/utils/ErrorMessageMapper.kt",
+      "bytes": 1000,
+      "sha256": "efdd9f88d77a798697a1b5ce638236124cfb98ae297c3b82a980aaa4a3709fc7",
+      "lines": 22,
+      "todo_count": 0,
+      "declared_types": [
+        "ErrorMessageMapper"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/utils/ExcelReportController.kt",
+      "bytes": 4157,
+      "sha256": "b41029a13b913982e80d389aadbe974332d20620666048c3516d8d793d855ea0",
+      "lines": 105,
+      "todo_count": 0,
+      "declared_types": [
+        "ExcelReportController"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/utils/GOSTMeasurementTable.kt",
+      "bytes": 4104,
+      "sha256": "e77193848057ad29ee59a8e267e65222cbec5a95eb94e17fbd739ebbdb11c4b4",
+      "lines": 63,
+      "todo_count": 0,
+      "declared_types": [
+        "MeasurementRule",
+        "GOSTMeasurementTable"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/utils/GostKiTable.kt",
+      "bytes": 2358,
+      "sha256": "572fb6006e823eb97621681e211ab5e8b608874e22d01fa7176ea66d109bd89d",
+      "lines": 83,
+      "todo_count": 0,
+      "declared_types": [
+        "KiCoefficients",
+        "GostKiTable"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/utils/MeasurementPointRule.kt",
+      "bytes": 9322,
+      "sha256": "edc8230291f1c56f10433b6d10bcd36bc3872d297df459173837458cae4b5866",
+      "lines": 144,
+      "todo_count": 0,
+      "declared_types": [
+        "MeasurementPointRule",
+        "AspectRatioCategory",
+        "RectangularMeasurementRules"
+      ]
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/utils/NavControllerExtensions.kt",
+      "bytes": 456,
+      "sha256": "1b6e115bac0851a0c42c16e1991038a2241001ba8c86260a7c5682ebc287c2f2",
+      "lines": 16,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/java/com/calculation/tipcalculation/utils/RootDetection.kt",
+      "bytes": 3550,
+      "sha256": "92e989170b793d6c8a0f5bdd987d30dbca121b24e19f6fc71cf1f9aaf63edfef",
+      "lines": 77,
+      "todo_count": 0,
+      "declared_types": [
+        "RootDetection"
+      ]
+    },
+    {
+      "path": "app/src/main/res/drawable/calculator_svgrepo_com.xml",
+      "bytes": 841,
+      "sha256": "3e3c005ba167d47bc7e153701e650e4523edfba4981e1f817d5eb1829e851dfd",
+      "lines": 5,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/excel_icon.xml",
+      "bytes": 2623,
+      "sha256": "e37e250cecedf2a232839c28420121da8855789e35d65346adead0a2b87d42bf",
+      "lines": 39,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/external_transmission_svgrepo_com.xml",
+      "bytes": 1097,
+      "sha256": "7c3a6adfe17f60ed8f1f046ee10520b9905a09a1e2571ac40eba5ec0ea896ae4",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_close.xml",
+      "bytes": 954,
+      "sha256": "5106816ec20cda779970e6320ac884a326a5e6275bf3fe319c541e865766fa87",
+      "lines": 5,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_delete.xml",
+      "bytes": 1247,
+      "sha256": "54bbc39368ecb16cbdeddfc91061611167f88197d3cd160f57bcdfe5cbecfb9d",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_document.xml",
+      "bytes": 1918,
+      "sha256": "e3724ff364af4ffc1dbaeaf729170bffed9d9a0361f63e63524237fb142b177c",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_eye.xml",
+      "bytes": 826,
+      "sha256": "a7e18d974d9dd8d2a121e5499e9529671b2c18c1d365f324091a6ebfb7588f30",
+      "lines": 7,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_formula.xml",
+      "bytes": 1166,
+      "sha256": "f5be35ba5c7c6a4dbf1739408bb8c899e9ce71d5c2816883649a7bb1cda3f4fb",
+      "lines": 5,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_history.xml",
+      "bytes": 1936,
+      "sha256": "66f299f3e4d2f528ac24ced9dfd3bb4750d637d9c473a616db675ee3a7e2eb17",
+      "lines": 7,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_background.xml",
+      "bytes": 4867,
+      "sha256": "720fa3ffbfe2c5b4a340d5dcd7efde0d2069a51f18404835246c54e63ef761d4",
+      "lines": 74,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "bytes": 1702,
+      "sha256": "01d1a6a6c1234eb7fe270d097eb283d72b9c95ae5118886f1b6573aad280f1f7",
+      "lines": 30,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_main.xml",
+      "bytes": 2846,
+      "sha256": "95f52e31bd110d084a95b9b5a4345247b23c9f154cb26d6e2f940fc150f81c8b",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_measurement.xml",
+      "bytes": 950,
+      "sha256": "359a8638a5bfa7e954d5f3d6d0bd26788e4cb84a5a273c4a97c6a35251ea1f44",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_ruler.xml",
+      "bytes": 938,
+      "sha256": "b2efd780d51b100e5a74625a2ed5aa5bb52bbb825770d265dc91798d2161d472",
+      "lines": 12,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_save.xml",
+      "bytes": 868,
+      "sha256": "537c350a7bc00ea3538223da30481f1ae0b38ed6758b521237f1fac475c73504",
+      "lines": 5,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/internal_transmission_svgrepo_com.xml",
+      "bytes": 1097,
+      "sha256": "d1f8f84dd59d3dc7c79224d02bfca518c4b288606f78ec80247212e786664f06",
+      "lines": 11,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/result_svgrepo_com.xml",
+      "bytes": 884,
+      "sha256": "7faa6dd9161bb735bc47f29a29bb5cbf12e32afbdfff497c354458d6506a22e9",
+      "lines": 17,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/settings_svgrepo_com.xml",
+      "bytes": 3017,
+      "sha256": "42e102415c83e2462a41d3fda33a052803d67e6d510c110cc6b05274565b66fd",
+      "lines": 5,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/drawable/speed_count.xml",
+      "bytes": 848,
+      "sha256": "91b5189c29ca7485ed7e4ebd9d0a3850a6f193fdf912e24d853b14e49dad16c3",
+      "lines": 5,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/font/poppins_black.ttf",
+      "bytes": 151396,
+      "sha256": "291e4388a436cf0c0d532ce4735a4ca36bd2286912b051ea423d5c383be06cd7"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_blackitalic.ttf",
+      "bytes": 171604,
+      "sha256": "a5e3e31e9dc6878269fdda8a968f8c0212beef9f7ef6028b6d1e02293316db7d"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_bold.ttf",
+      "bytes": 153944,
+      "sha256": "7219547ee25334cbac0fe4b3acf0bf631e48ebb622c71af038edaaa652c60875"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_bolditalic.ttf",
+      "bytes": 176588,
+      "sha256": "9d4d9f3c2c289eaec403660ec215bdc45e62b49f978807714bfc31ca7916c8fe"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_extrabold.ttf",
+      "bytes": 152764,
+      "sha256": "94a215f88fbde9099cb3bd1431b8142aba26af36f8771effec56a94bc3aad1fd"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_extrabolditalic.ttf",
+      "bytes": 173916,
+      "sha256": "bba986e116690660f70d3ebb18a74d8d2c8eafcda6c28c8ffc4306aa1e2b91e4"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_extralight.ttf",
+      "bytes": 161456,
+      "sha256": "60c4bb1b8f272f0ac4702b962cc46e58e885a65624479be1c0646c9e37d9ce62"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_extralightitalic.ttf",
+      "bytes": 186168,
+      "sha256": "05418f4d333f25ddaf359adaf39b2777e64dad0f83c3fa4502d193d0ad19a9b7"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_italic.ttf",
+      "bytes": 182012,
+      "sha256": "3225cec6a018310497ea9ee116aa43b2a833464fed6156dceb9a3a4424bb8613"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_light.ttf",
+      "bytes": 159892,
+      "sha256": "647f014d36822ef7e0413ffbb65598ae0cb57fb798e635c63912c93d94eb356a"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_lightitalic.ttf",
+      "bytes": 184460,
+      "sha256": "6d00aa5531c8b8ba0934de7925985c6636c99fbc89b4c9f79629fb4a9067654f"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_medium.ttf",
+      "bytes": 156520,
+      "sha256": "8d909883de81344e0fbcfef30e931872e92d9aeecdf85b6dcf6e0b28c078e98e"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_mediumitalic.ttf",
+      "bytes": 180444,
+      "sha256": "449f6bd907fe29dbdfd5ef0990bdbb7fd800efa748a83f7b7529dcb94f79955b"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_regular.ttf",
+      "bytes": 158240,
+      "sha256": "707fdc5c8bab57a90061c6a8ed7b70d5ffb82fc810e994e79f90bace890c255a"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_semibold.ttf",
+      "bytes": 155232,
+      "sha256": "248c0244b350ec68880996aa6be6d7796274b49992d5fcbbefe251906aa4ea36"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_semibolditalic.ttf",
+      "bytes": 178584,
+      "sha256": "74b31cbc29dc90c2d630e77673e7b6f714ff9bb01e5d424670bc61ca85b6093a"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_thin.ttf",
+      "bytes": 161652,
+      "sha256": "95875f9ef0d12d5cbdd64852933a578021c810cec247f7564207e046cf6c7289"
+    },
+    {
+      "path": "app/src/main/res/font/poppins_thinitalic.ttf",
+      "bytes": 187044,
+      "sha256": "043226b0e187263ab54de3e971b663a77e52c3857cbb235c8410388db6d28de8"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "bytes": 268,
+      "sha256": "892be33836a05522c5f327b2d31bd984f5511d3bc43f74dceb4faa63fc1cb647",
+      "lines": 5,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "bytes": 268,
+      "sha256": "892be33836a05522c5f327b2d31bd984f5511d3bc43f74dceb4faa63fc1cb647",
+      "lines": 5,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+      "bytes": 4382,
+      "sha256": "791202b54f4d812f27c66424ef1bb369fd2f0ddb1305771cbee4c2c472f17854"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher_foreground.webp",
+      "bytes": 11120,
+      "sha256": "5350b9ebd9456e459b6acb4bb70778bee88b9ae36f80d0f9fad4514498800721"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.webp",
+      "bytes": 6796,
+      "sha256": "f67ce6881071c1c3d8012a2b68b3d3525d6215d1a7dd1e57209d604b6cdfb23f"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher.webp",
+      "bytes": 2648,
+      "sha256": "5c9ff0b440d556d61408a747fea65f044c55be627c86facecf008877b4d24d6c"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher_foreground.webp",
+      "bytes": 5934,
+      "sha256": "50eb4c38c282d7eca3809bd5dc62a084195236a892e73b1b415c1c953b167eaa"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.webp",
+      "bytes": 3848,
+      "sha256": "9dfe4b941805629d12d34abfcadf38d0c21f579e3e2ba6a9c866c7a12d433194"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
+      "bytes": 6828,
+      "sha256": "84b6d9894d88d7d7740d533bc341c92aa2493cdf88fb40084b366957e550d51a"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.webp",
+      "bytes": 17984,
+      "sha256": "3ad83ed6dd0b866e6fa6649fa32191ee1ba2423514c0a69c9c1f333daf6fd106"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp",
+      "bytes": 10296,
+      "sha256": "faecdef05140b5aa9c69d59d9c5218147bb1cc068927025ceaa3c719f65dbf2d"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+      "bytes": 13050,
+      "sha256": "db193a15285a846ec45533d85e5ef70da822ae5a7bf829901920e0e64e02a216"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.webp",
+      "bytes": 34734,
+      "sha256": "59abe1593d561c41b871cb5d8e3f9aca44457397d77563577983ef45e1e770b5"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp",
+      "bytes": 18794,
+      "sha256": "511ee68ce20bf0736e3621840a40fa5a2bc230bba0ce91fe53e2ae6fc6ec9cd5"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "bytes": 20360,
+      "sha256": "5d14cdb646e3ec70f27686b73b826a1467d6cd5fd3fe9e4d48d0b86b76d61b50"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "bytes": 56286,
+      "sha256": "eeec3cdb0ced4a2db8eaa3a5d4be69c97e14882cc0b2cb3540dbef31fb8fc507"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "bytes": 28446,
+      "sha256": "ff84e25b9cc50cd079f624da0eddbf9a1756149c9ef8a5fd1c76206844ec7397"
+    },
+    {
+      "path": "app/src/main/res/values/colors.xml",
+      "bytes": 378,
+      "sha256": "b5626527d503417f0d8e5b1e08f338de7b31173bf0e122815f03e64932adbd88",
+      "lines": 10,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "bytes": 117,
+      "sha256": "70754ff896c1d13976e62d5dfdc81f53d1c0cb12d87c641c3d447be718486d96",
+      "lines": 3,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/values/themes.xml",
+      "bytes": 156,
+      "sha256": "a8db297b2e13836654931bea92cec5113d0511eccef75e395a16ffe52bade5a6",
+      "lines": 5,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/xml/backup_rules.xml",
+      "bytes": 478,
+      "sha256": "9f7e4c84c8fd2c81478d15962383f47cc6ff55d62abcd40c8ffa6fc08a8c35b7",
+      "lines": 13,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/xml/data_extraction_rules.xml",
+      "bytes": 551,
+      "sha256": "cb1fc47ab4a984530ed60e0e6ee638929c3038290e7e7e0b4b03a3a30fbe7381",
+      "lines": 19,
+      "todo_count": 1,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/main/res/xml/file_paths.xml",
+      "bytes": 144,
+      "sha256": "fa17745ce8b887649bb55d446335756408571e3b14c1c1ebeb6d1f620c2b8481",
+      "lines": 6,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "app/src/test/java/com/calculation/tipcalculation/ExampleUnitTest.kt",
+      "bytes": 354,
+      "sha256": "f73d6c2e61b8f94b1093b4c500a3e708f293b71520d966b7fb48d387ba74135f",
+      "lines": 17,
+      "todo_count": 0,
+      "declared_types": [
+        "ExampleUnitTest"
+      ]
+    },
+    {
+      "path": "build.gradle.kts",
+      "bytes": 396,
+      "sha256": "bf8ddba0171836bb00cbed1ef1646686aab25a9a100e6ea9aa71fdc14e3edabe",
+      "lines": 8,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "gradle.properties",
+      "bytes": 1369,
+      "sha256": "0af1c7bb9796012ffa1bb293803f13d2dcc6f0c3688f4be5a32528dddb7e56e2",
+      "lines": 23,
+      "todo_count": 0,
+      "declared_types": [
+        "so",
+        "includes",
+        "for"
+      ]
+    },
+    {
+      "path": "gradle/libs.versions.toml",
+      "bytes": 3260,
+      "sha256": "6c5874ee83a2d100bc86f5c60b308c921dd040f62ca3ac2bf7a61cdb2b93dab3",
+      "lines": 56,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "bytes": 59203,
+      "sha256": "e996d452d2645e70c01c11143ca2d3742734a28da2bf61f25c82bdc288c9e637"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "bytes": 233,
+      "sha256": "38b2198b3b2bc435afa1b2fe0ad8b33bd3d9f90b3420bcbe174de8835e441dd7",
+      "lines": 6,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "gradlew",
+      "bytes": 5766,
+      "sha256": "63135287117a1e6d12c84580f1f49c61d1ba02218ecd28660605e97f976e7d65",
+      "lines": 185,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "gradlew.bat",
+      "bytes": 2674,
+      "sha256": "c46a27c79007746de5922b17abb6230d64ad8b1ba3ad1585ee5c6543c2a9b129",
+      "lines": 89,
+      "todo_count": 0,
+      "declared_types": []
+    },
+    {
+      "path": "settings.gradle.kts",
+      "bytes": 540,
+      "sha256": "9db1b46f9ee7fb882315ac6c5bb1e1180f0e4b7d0163279796cfd9dcdfce138e",
+      "lines": 25,
+      "todo_count": 0,
+      "declared_types": []
+    }
+  ],
+  "legacy_extensions": {
+    "(none)": 5,
+    ".md": 1,
+    ".kts": 3,
+    ".pro": 1,
+    ".kt": 195,
+    ".xml": 28,
+    ".png": 1,
+    ".ttf": 18,
+    ".webp": 15,
+    ".properties": 2,
+    ".toml": 1,
+    ".jar": 1,
+    ".bat": 1
+  },
+  "unique_embedded_images": 5,
+  "duplicate_image_groups": [
+    [
+      "Лаб_Общее 1-5\\3 лаб решение.docx:word/media/image1.png",
+      "Лаб_Общее 1-5\\Лаб3.docx:word/media/image1.png"
+    ],
+    [
+      "Лаб_Общее 1-5\\3 лаб решение.docx:word/media/image2.png",
+      "Лаб_Общее 1-5\\Лаб3.docx:word/media/image2.png"
+    ],
+    [
+      "Лаб_Общее 1-5\\3 лаб решение.docx:word/media/image3.png",
+      "Лаб_Общее 1-5\\Лаб3.docx:word/media/image3.png"
+    ],
+    [
+      "Лаб_Общее 1-5\\3 лаб решение.docx:word/media/image4.png",
+      "Лаб_Общее 1-5\\Лаб3.docx:word/media/image4.png"
+    ],
+    [
+      "Лаб_Общее 1-5\\3 лаб решение.docx:word/media/image5.png",
+      "Лаб_Общее 1-5\\Лаб3.docx:word/media/image5.png"
+    ]
+  ],
+  "findings": [
+    {
+      "id": "А-01",
+      "file": "CalculateRoundSectionUseCase.kt",
+      "finding": "De = D / PI, but section 2.6 of GOST specifies De = D for a circle",
+      "status": "Legacy source retained; correct De = D in portable MVP"
+    },
+    {
+      "id": "А-02",
+      "file": "GOSTMeasurementTable.kt",
+      "finding": "Diameter boundaries 200.01 etc leave fractional gaps; L/De inclusivity differs from scanned table",
+      "status": "Legacy normative lookup excluded from MVP"
+    },
+    {
+      "id": "А-03",
+      "file": "GostKiTable.kt",
+      "finding": "95.35 and 91.43 raise symmetry/order questions; the same values appear in the scanned standard table",
+      "status": "No arbitrary correction; expert verification required"
+    },
+    {
+      "id": "А-04",
+      "file": "CalculationCommon.kt; ExternalCalculationUseCase.kt",
+      "finding": "Unexplained coefficient 0.00245, pressure labels Pa, and mixed 273 / 273.2; traceable dimensional basis absent",
+      "status": "New dry-ideal-gas-v1 model, explicitly not a numerical port"
+    },
+    {
+      "id": "А-05",
+      "file": "DatabaseModule.kt; RoomMigrations.kt",
+      "finding": "MIGRATION_1_2 is declared but not registered in the current builder; destructive fallback is enabled",
+      "status": "Legacy migration acceptance pending; portable storage is separate SQLite database"
+    },
+    {
+      "id": "А-06",
+      "file": "Archived source snapshots",
+      "finding": "Archived DatabaseModule.kt differs from repository base; old static results must not be treated as evidence of the current runtime",
+      "status": "Historical 7 PASS / 3 FINDING retained as historical evidence only"
+    }
+  ]
+}

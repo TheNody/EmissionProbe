@@ -1,0 +1,18 @@
+{
+  "executed_at": "2026-12-10T20:13:11.446904+03:00",
+  "docker_version": "29.1.3",
+  "compose_version": "2.40.3+ds1-0ubuntu1~22.04.1",
+  "image_id": "sha256:2a34d3162d030307eb4bf98d7127b7afea04ee92e8a8789b0202ce68044bc57c",
+  "health": "healthy",
+  "uid": "10001",
+  "read_only_rootfs": true,
+  "loopback_only": true,
+  "persistence_after_force_recreate": "PASS",
+  "record_id": "953ef9bb5ee44c8b9a51ecabece324cc",
+  "record_equal_before_after": true,
+  "health_endpoint": {
+    "status": "ok",
+    "method": "dry-ideal-gas-v1",
+    "schema": 1
+  }
+}

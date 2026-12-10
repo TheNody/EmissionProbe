@@ -19,3 +19,10 @@ keystorefile.jks
 /app/release/
 app/schemas/*
 !app/schemas/.gitkeep
+__pycache__/
+*.py[cod]
+/data/
+.venv/
+*.webm
+/deliverables/_render/
+*.log

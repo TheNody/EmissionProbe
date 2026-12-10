@@ -1,0 +1,92 @@
+[
+  {
+    "task": "TASK-01",
+    "issue": 1,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/1",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-02",
+    "issue": 2,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/2",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-03",
+    "issue": 3,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/3",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-04",
+    "issue": 4,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/4",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-05",
+    "issue": 5,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/5",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-06",
+    "issue": 6,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/6",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-07",
+    "issue": 7,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/7",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-08",
+    "issue": 8,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/8",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-09",
+    "issue": 9,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/9",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-10",
+    "issue": 10,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/10",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-11",
+    "issue": 11,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/11",
+    "state": "closed"
+  },
+  {
+    "task": "TASK-12",
+    "issue": 12,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/12",
+    "state": "open"
+  },
+  {
+    "task": "TASK-13",
+    "issue": 13,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/13",
+    "state": "open"
+  },
+  {
+    "task": "TASK-14",
+    "issue": 14,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/14",
+    "state": "open"
+  },
+  {
+    "task": "TASK-15",
+    "issue": 15,
+    "url": "https://github.com/TheNody/EmissionProbe/issues/15",
+    "state": "open"
+  }
+]

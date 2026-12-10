@@ -1,0 +1,123 @@
+{
+  "executed_at": "2026-12-10T20:06:24.175746+03:00",
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tests_run": 28,
+  "passed": 28,
+  "failures": 0,
+  "errors": 0,
+  "results": [
+    {
+      "test": "tests.test_mvp.APITests.test_cross_origin_mutation_denied",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.APITests.test_full_workflow",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.APITests.test_health",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.APITests.test_invalid_input_returns_422",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.APITests.test_missing_record",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.APITests.test_static_path_traversal_denied",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_below_standard_velocity_warning",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_deduplicate_and_sort_tips",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_demo_reference",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_empty_speeds",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_empty_tips",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_ideal_maximum",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_independent_volume_reference",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_internal_manual_selection",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_internal_over_limit_warning",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_invalid_geometry",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_invalid_temperature",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_no_suitable_tip",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_nonfinite_inputs",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_nonpositive_absolute_pressure",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_rectangular_reference",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_short_section_warning",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.CalculationTests.test_unknown_selected_tip",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.PersistenceTests.test_delete_one_preserves_other",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.PersistenceTests.test_query_is_parameterized",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.PersistenceTests.test_restart_preserves_snapshot",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.PersistenceTests.test_xlsx_contains_exact_inputs_and_numbers",
+      "status": "PASS"
+    },
+    {
+      "test": "tests.test_mvp.PersistenceTests.test_xlsx_title_cannot_become_formula",
+      "status": "PASS"
+    }
+  ]
+}
