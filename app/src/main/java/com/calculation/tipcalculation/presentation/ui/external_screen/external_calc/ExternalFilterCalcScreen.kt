@@ -6,6 +6,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.unit.dp
@@ -24,6 +25,7 @@ fun ExternalFilterCalcScreen(
 ) {
     val savedResult = viewModel.savedResult.collectAsState().value
     val speedCount by viewModel.speedCount.collectAsState()
+    val error by viewModel.error.collectAsState()
     val focusManager = LocalFocusManager.current
     val showExitDialog = remember { mutableStateOf(false) }
 
@@ -64,7 +66,7 @@ fun ExternalFilterCalcScreen(
 
             LazyColumn(
                 modifier = Modifier
-                    .fillMaxSize()
+                    .fillMaxSize().testTag("external-form")
                     .statusBarsPadding()
                     .padding(horizontal = 24.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
@@ -84,6 +86,7 @@ fun ExternalFilterCalcScreen(
                         value = fields[index].value,
                         onValueChange = { fields[index].value = it },
                         placeholder = fields[index].placeholder,
+                        modifier = Modifier.testTag("external-field-$index"),
                         focusRequester = focusRequesters[index],
                         onDone = {
                             if (index + 1 < focusRequesters.size) {
@@ -101,6 +104,7 @@ fun ExternalFilterCalcScreen(
                         value = speedValues[index],
                         onValueChange = { speedValues[index] = it },
                         placeholder = "Введите V${index + 1} (м/с)",
+                        modifier = Modifier.testTag("external-speed-$index"),
                         focusRequester = focusRequesters[globalIndex],
                         onDone = {
                             if (globalIndex + 1 < focusRequesters.size) {
@@ -114,14 +118,15 @@ fun ExternalFilterCalcScreen(
 
                 item {
                     Spacer(modifier = Modifier.height(24.dp))
+                    error?.let { Text(it, color = MaterialTheme.colorScheme.error) }
                     GradientConfirmButton2(
                         modifier = Modifier.navigationBarsPadding(),
                         onClick = {
                             viewModel.calculateExternalResult(
                                 fieldValues = fields.map { it.value },
-                                speeds = speedValues
+                                speeds = speedValues,
+                                onSuccess = { navController.navigate(Screen.ExternalResult.route) }
                             )
-                            navController.navigate(Screen.ExternalResult.route)
                         }
                     )
                 }

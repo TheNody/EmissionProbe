@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-12-10T21:41:37.394079+03:00",
+  "platform": "Native Android APK",
+  "package": "com.calculation.tipcalculation",
+  "version": "1.1.0",
+  "device": "EmissionProbe_API35",
+  "api": "35",
+  "unit_tests": 16,
+  "unit_test_names": [
+    "sampleDeviation",
+    "demonstrationFlow",
+    "nanSpeedRejected",
+    "circleEquivalentDiameter",
+    "emptySpeedRejected",
+    "independentVolumeReference",
+    "oneValueDeviation",
+    "decimalCommaAccepted",
+    "zeroSpeedRejected",
+    "invalidCircleRejected",
+    "averageSpeed",
+    "invalidTemperatureRejected",
+    "nonpositivePressureRejected",
+    "largerTipExceedsPump",
+    "missingFieldRejected",
+    "addition_isCorrect"
+  ],
+  "instrumented_tests": 3,
+  "instrumented_test_names": [
+    "useAppContext",
+    "nativeLaunch",
+    "externalCalculationValidationAndSave"
+  ],
+  "apk_bytes": 23499494,
+  "apk_sha256": "82dc993dffad6bacec8a0b482c67bab0dc17be1cafbd4776e4d93767eba3e211",
+  "validation_error": "PASS",
+  "external_mean": 10.0,
+  "selected_tip": 6.0,
+  "selected_flow": 12.807951730267098,
+  "history_after_restart": "PASS",
+  "history_after_reinstall": "PASS",
+  "records_preserved": 1,
+  "xlsx_device_path": "/sdcard/Download/TipReports/Отчёт_10_12_2026_21_44.xlsx",
+  "xlsx_bytes": 3926,
+  "status": "PASS",
+  "docker_apk_build": "PASS",
+  "docker_apk_sha256": "2282d4da2b2c36319e309ee29aedc769eecd67a1a2c6d57a9757450a66291130",
+  "installed_version_details": [
+    "versionCode=2 minSdk=26 targetSdk=36",
+    "versionName=1.1.0"
+  ]
+}

@@ -15,7 +15,7 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'deliverables'; ASSETS=OUT/'assets'
-DATA=json.loads((ROOT/'docs/project_data.json').read_text(encoding='utf-8'))
+DATA=json.loads((ROOT/'docs/archive/project_data_web.json' if (ROOT/'docs/archive/project_data_web.json').exists() else ROOT/'docs/project_data.json').read_text(encoding='utf-8'))
 TASKS=json.loads((ROOT/'docs/backlog.json').read_text(encoding='utf-8'))
 TESTS=json.loads((OUT/'evidence/tests.json').read_text(encoding='utf-8'))
 BROWSER=json.loads((OUT/'evidence/browser.json').read_text(encoding='utf-8'))

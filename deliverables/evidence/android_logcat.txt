@@ -1,0 +1,493 @@
+--------- beginning of main
+12-10 21:27:43.242   999   999 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-10 21:35:13.598  4586  4586 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:35:13.603  4586  4586 I AndroidRuntime: Using default boot image
+12-10 21:35:13.603  4586  4586 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:35:13.783  4586  4586 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:35:14.856  4586  4586 D AndroidRuntime: Shutting down VM
+12-10 21:36:21.411  4772  4772 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:36:21.414  4772  4772 I AndroidRuntime: Using default boot image
+12-10 21:36:21.414  4772  4772 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:36:21.488  4772  4772 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-10 21:36:29.485  4772  4772 I AndroidRuntime: VM exiting with result code 0.
+12-10 21:38:30.955  5084  5084 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:38:30.959  5084  5084 I AndroidRuntime: Using default boot image
+12-10 21:38:30.959  5084  5084 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:38:31.039  5084  5084 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-10 21:38:37.263  5105  5105 D ExternalCalcViewModel: Результат: ExternalResultData(patm=101325.0, tsr=120.0, tasp=20.0, plsr=-250.0, preom=1500.0, speeds=[8.0, 10.0, 12.0], srznach=10.0, sigma=1.3333333333333333, sko=2.0, average=7.497671476376838, calculatedTip=7.497671476376838, tipSize=6.0, aspUsl=12.807951730267098, result=0.0, aspUsl1=12.807951730267098, duslov1=7.497671476376838, vibrNak=6.0, dreal=6.0, vsp2=12.807951730267098, closestDiameter=8.0, firstSuitableDiameter=6.0, suitableDiameters=[4.0, 5.0, 6.0], unsuitableDiameters=[8.0], checkedDiametersList=[(4.0, 5.692422991229821), (5.0, 8.894410923796595), (6.0, 12.807951730267098), (8.0, 22.769691964919286)], selectedVp=12.807951730267098)
+12-10 21:38:38.085  5084  5084 I AndroidRuntime: VM exiting with result code 0.
+12-10 21:39:10.288  5410  5410 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:39:10.291  5410  5410 I AndroidRuntime: Using default boot image
+12-10 21:39:10.291  5410  5410 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:39:10.359  5410  5410 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:39:11.396  5410  5410 D AndroidRuntime: Shutting down VM
+12-10 21:40:14.234  5477  5477 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:14.237  5477  5477 I AndroidRuntime: Using default boot image
+12-10 21:40:14.237  5477  5477 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:14.312  5477  5477 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:15.373  5477  5477 D AndroidRuntime: Shutting down VM
+12-10 21:40:17.020  5509  5509 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:17.023  5509  5509 I AndroidRuntime: Using default boot image
+12-10 21:40:17.023  5509  5509 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:17.097  5509  5509 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:18.124  5509  5509 D AndroidRuntime: Shutting down VM
+12-10 21:40:19.738  5537  5537 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:19.741  5537  5537 I AndroidRuntime: Using default boot image
+12-10 21:40:19.741  5537  5537 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:19.823  5537  5537 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:20.849  5537  5537 D AndroidRuntime: Shutting down VM
+12-10 21:40:22.724  5558  5558 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:22.727  5558  5558 I AndroidRuntime: Using default boot image
+12-10 21:40:22.727  5558  5558 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:22.794  5558  5558 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:23.814  5558  5558 D AndroidRuntime: Shutting down VM
+12-10 21:40:25.692  5579  5579 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:25.695  5579  5579 I AndroidRuntime: Using default boot image
+12-10 21:40:25.695  5579  5579 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:25.762  5579  5579 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:26.783  5579  5579 D AndroidRuntime: Shutting down VM
+12-10 21:40:28.651  5600  5600 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:28.654  5600  5600 I AndroidRuntime: Using default boot image
+12-10 21:40:28.654  5600  5600 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:28.724  5600  5600 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:29.748  5600  5600 D AndroidRuntime: Shutting down VM
+12-10 21:40:31.606  5622  5622 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:31.609  5622  5622 I AndroidRuntime: Using default boot image
+12-10 21:40:31.609  5622  5622 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:31.676  5622  5622 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:32.697  5622  5622 D AndroidRuntime: Shutting down VM
+12-10 21:40:34.578  5643  5643 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:34.581  5643  5643 I AndroidRuntime: Using default boot image
+12-10 21:40:34.581  5643  5643 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:34.648  5643  5643 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:35.666  5643  5643 D AndroidRuntime: Shutting down VM
+12-10 21:40:37.505  5664  5664 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:37.507  5664  5664 I AndroidRuntime: Using default boot image
+12-10 21:40:37.508  5664  5664 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:37.581  5664  5664 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:38.605  5664  5664 D AndroidRuntime: Shutting down VM
+12-10 21:40:40.464  5686  5686 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:40.468  5686  5686 I AndroidRuntime: Using default boot image
+12-10 21:40:40.468  5686  5686 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:40.533  5686  5686 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:41.550  5686  5686 D AndroidRuntime: Shutting down VM
+12-10 21:40:43.401  5707  5707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:43.404  5707  5707 I AndroidRuntime: Using default boot image
+12-10 21:40:43.404  5707  5707 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:43.471  5707  5707 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:44.491  5707  5707 D AndroidRuntime: Shutting down VM
+12-10 21:40:46.383  5728  5728 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:40:46.387  5728  5728 I AndroidRuntime: Using default boot image
+12-10 21:40:46.387  5728  5728 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:40:46.464  5728  5728 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:40:47.484  5728  5728 D AndroidRuntime: Shutting down VM
+12-10 21:41:31.766  5754  5754 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:41:31.770  5754  5754 I AndroidRuntime: Using default boot image
+12-10 21:41:31.770  5754  5754 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:41:31.842  5754  5754 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:41:32.858  5754  5754 D AndroidRuntime: Shutting down VM
+12-10 21:41:44.363  5770  5770 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:41:44.366  5770  5770 I AndroidRuntime: Using default boot image
+12-10 21:41:44.366  5770  5770 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:41:44.433  5770  5770 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:41:45.456  5770  5770 D AndroidRuntime: Shutting down VM
+12-10 21:41:46.489  5786  5786 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:41:46.492  5786  5786 I AndroidRuntime: Using default boot image
+12-10 21:41:46.492  5786  5786 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:41:46.563  5786  5786 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:41:47.580  5786  5786 D AndroidRuntime: Shutting down VM
+12-10 21:41:49.306  5808  5808 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:41:49.308  5808  5808 I AndroidRuntime: Using default boot image
+12-10 21:41:49.308  5808  5808 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:41:49.374  5808  5808 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:41:50.402  5808  5808 D AndroidRuntime: Shutting down VM
+12-10 21:42:44.340  5873  5873 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:42:44.343  5873  5873 I AndroidRuntime: Using default boot image
+12-10 21:42:44.344  5873  5873 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:42:44.419  5873  5873 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:42:45.459  5873  5873 D AndroidRuntime: Shutting down VM
+12-10 21:42:47.076  5899  5899 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:42:47.079  5899  5899 I AndroidRuntime: Using default boot image
+12-10 21:42:47.079  5899  5899 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:42:47.163  5899  5899 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:42:48.185  5899  5899 D AndroidRuntime: Shutting down VM
+12-10 21:42:53.285  5989  5989 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:42:53.288  5989  5989 I AndroidRuntime: Using default boot image
+12-10 21:42:53.288  5989  5989 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:42:53.368  5989  5989 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:42:54.420  5989  5989 D AndroidRuntime: Shutting down VM
+12-10 21:42:56.051  6015  6015 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:42:56.054  6015  6015 I AndroidRuntime: Using default boot image
+12-10 21:42:56.054  6015  6015 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:42:56.126  6015  6015 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:42:57.153  6015  6015 D AndroidRuntime: Shutting down VM
+12-10 21:42:59.298  6039  6039 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:42:59.304  6039  6039 I AndroidRuntime: Using default boot image
+12-10 21:42:59.304  6039  6039 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:42:59.388  6039  6039 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:00.417  6039  6039 D AndroidRuntime: Shutting down VM
+12-10 21:43:02.537  6076  6076 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:02.540  6076  6076 I AndroidRuntime: Using default boot image
+12-10 21:43:02.540  6076  6076 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:02.610  6076  6076 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:03.632  6076  6076 D AndroidRuntime: Shutting down VM
+12-10 21:43:05.778  6121  6121 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:05.788  6121  6121 I AndroidRuntime: Using default boot image
+12-10 21:43:05.788  6121  6121 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:05.972  6121  6121 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:07.032  6121  6121 D AndroidRuntime: Shutting down VM
+12-10 21:43:09.189  6162  6162 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:09.192  6162  6162 I AndroidRuntime: Using default boot image
+12-10 21:43:09.192  6162  6162 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:09.268  6162  6162 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:10.311  6162  6162 D AndroidRuntime: Shutting down VM
+12-10 21:43:17.240  6304  6304 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:17.243  6304  6304 I AndroidRuntime: Using default boot image
+12-10 21:43:17.243  6304  6304 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:17.315  6304  6304 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:18.367  6304  6304 D AndroidRuntime: Shutting down VM
+12-10 21:43:19.991  6330  6330 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:19.995  6330  6330 I AndroidRuntime: Using default boot image
+12-10 21:43:19.995  6330  6330 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:20.080  6330  6330 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:21.101  6330  6330 D AndroidRuntime: Shutting down VM
+12-10 21:43:22.723  6357  6357 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:22.729  6357  6357 I AndroidRuntime: Using default boot image
+12-10 21:43:22.729  6357  6357 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:22.808  6357  6357 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:23.850  6357  6357 D AndroidRuntime: Shutting down VM
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: Ошибка при расчёте: Заполните числовое поле 1.
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: java.lang.IllegalArgumentException: Заполните числовое поле 1.
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.domain.usecase.common.CalculationCommon.parseInputs(CalculationCommon.kt:11)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.view_model.external_screen.external_calc_screen.ExternalCalcViewModel$calculateExternalResult$2.invokeSuspend(ExternalCalcViewModel.kt:54)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:363)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable$default(Cancellable.kt:21)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:88)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:123)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:52)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.BuildersKt.launch(Unknown Source:1)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:43)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.BuildersKt.launch$default(Unknown Source:1)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.view_model.external_screen.external_calc_screen.ExternalCalcViewModel.calculateExternalResult(ExternalCalcViewModel.kt:50)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.ui.external_screen.external_calc.ExternalFilterCalcScreenKt.ExternalFilterCalcScreen$lambda$46$lambda$45$lambda$38$lambda$37$lambda$36$lambda$35$lambda$34(ExternalFilterCalcScreen.kt:125)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.ui.external_screen.external_calc.ExternalFilterCalcScreenKt.$r8$lambda$UePedrJQjPKlgXrft06zzhan8M8(Unknown Source:0)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.ui.external_screen.external_calc.ExternalFilterCalcScreenKt$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.components.CustomButtonKt.GradientConfirmButton2$lambda$11$lambda$10(CustomButton.kt:159)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.components.CustomButtonKt.$r8$lambda$qYnIUfREGDOW4t4I1qkmDmR4doA(Unknown Source:0)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.components.CustomButtonKt$$ExternalSyntheticLambda5.invoke(D8$$SyntheticClass:0)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke-k-4lQ0M(Clickable.kt:699)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke(Clickable.kt:693)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.foundation.gestures.TapGestureDetectorKt$detectTapAndPress$2$1.invokeSuspend(TapGestureDetector.kt:266)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:175)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:164)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:466)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl(CancellableContinuationImpl.kt:500)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$default(CancellableContinuationImpl.kt:489)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:364)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine.offerPointerEvent(SuspendingPointerInputFilter.kt:830)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.dispatchPointerEvent(SuspendingPointerInputFilter.kt:698)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.onPointerEvent-H0pRuoY(SuspendingPointerInputFilter.kt:724)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.foundation.AbstractClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1159)
+12-10 21:43:24.847  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:117)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2370)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2320)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2191)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:458)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1980)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.app.Activity.dispatchTouchEvent(Activity.java:4533)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:416)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.View.dispatchPointerEvent(View.java:16729)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:7947)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7710)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7106)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7295)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7352)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10214)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10165)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10134)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10356)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:295)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.os.MessageQueue.nativePollOnce(Native Method)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.os.MessageQueue.next(MessageQueue.java:346)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.os.Looper.loopOnce(Looper.java:189)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.os.Looper.loop(Looper.java:317)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at java.lang.reflect.Method.invoke(Native Method)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-10 21:43:24.848  6276  6276 E ExternalCalcViewModel: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+12-10 21:43:25.477  6380  6380 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:25.481  6380  6380 I AndroidRuntime: Using default boot image
+12-10 21:43:25.481  6380  6380 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:25.549  6380  6380 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:26.593  6380  6380 D AndroidRuntime: Shutting down VM
+12-10 21:43:28.756  6407  6407 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:28.770  6407  6407 I AndroidRuntime: Using default boot image
+12-10 21:43:28.770  6407  6407 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:28.869  6407  6407 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:29.899  6407  6407 D AndroidRuntime: Shutting down VM
+12-10 21:43:32.153  6447  6447 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:32.158  6447  6447 I AndroidRuntime: Using default boot image
+12-10 21:43:32.158  6447  6447 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:32.234  6447  6447 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:33.272  6447  6447 D AndroidRuntime: Shutting down VM
+12-10 21:43:35.486  6485  6485 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:35.489  6485  6485 I AndroidRuntime: Using default boot image
+12-10 21:43:35.489  6485  6485 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:35.587  6485  6485 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:36.617  6485  6485 D AndroidRuntime: Shutting down VM
+12-10 21:43:38.841  6525  6525 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:38.844  6525  6525 I AndroidRuntime: Using default boot image
+12-10 21:43:38.844  6525  6525 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:38.940  6525  6525 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:39.966  6525  6525 D AndroidRuntime: Shutting down VM
+12-10 21:43:42.187  6563  6563 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:42.189  6563  6563 I AndroidRuntime: Using default boot image
+12-10 21:43:42.189  6563  6563 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:42.301  6563  6563 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:43.337  6563  6563 D AndroidRuntime: Shutting down VM
+12-10 21:43:45.720  6601  6601 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:45.727  6601  6601 I AndroidRuntime: Using default boot image
+12-10 21:43:45.727  6601  6601 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:45.848  6601  6601 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:46.876  6601  6601 D AndroidRuntime: Shutting down VM
+12-10 21:43:49.124  6640  6640 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:49.128  6640  6640 I AndroidRuntime: Using default boot image
+12-10 21:43:49.128  6640  6640 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:49.221  6640  6640 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:50.248  6640  6640 D AndroidRuntime: Shutting down VM
+12-10 21:43:52.509  6678  6678 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:52.516  6678  6678 I AndroidRuntime: Using default boot image
+12-10 21:43:52.516  6678  6678 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:52.615  6678  6678 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:53.652  6678  6678 D AndroidRuntime: Shutting down VM
+12-10 21:43:56.185  6720  6720 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:56.189  6720  6720 I AndroidRuntime: Using default boot image
+12-10 21:43:56.189  6720  6720 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:43:56.286  6720  6720 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:43:57.317  6720  6720 D AndroidRuntime: Shutting down VM
+12-10 21:43:58.304  6276  6276 D ExternalCalcViewModel: Результат: ExternalResultData(patm=101325.0, tsr=120.0, tasp=20.0, plsr=-250.0, preom=1500.0, speeds=[8.0, 10.0, 12.0], srznach=10.0, sigma=1.3333333333333333, sko=2.0, average=7.497671476376838, calculatedTip=7.497671476376838, tipSize=6.0, aspUsl=12.807951730267098, result=0.0, aspUsl1=12.807951730267098, duslov1=7.497671476376838, vibrNak=6.0, dreal=6.0, vsp2=12.807951730267098, closestDiameter=8.0, firstSuitableDiameter=6.0, suitableDiameters=[4.0, 5.0, 6.0], unsuitableDiameters=[8.0], checkedDiametersList=[(4.0, 5.692422991229821), (5.0, 8.894410923796595), (6.0, 12.807951730267098), (8.0, 22.769691964919286)], selectedVp=12.807951730267098)
+12-10 21:43:59.946  6744  6744 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:43:59.950  6744  6744 I AndroidRuntime: Using default boot image
+12-10 21:43:59.950  6744  6744 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:44:00.028  6744  6744 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:44:01.060  6744  6744 D AndroidRuntime: Shutting down VM
+12-10 21:44:02.343  6765  6765 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:44:02.346  6765  6765 I AndroidRuntime: Using default boot image
+12-10 21:44:02.346  6765  6765 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:44:02.420  6765  6765 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:44:03.439  6765  6765 D AndroidRuntime: Shutting down VM
+12-10 21:44:05.354  6786  6786 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:44:05.359  6786  6786 I AndroidRuntime: Using default boot image
+12-10 21:44:05.359  6786  6786 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:44:05.478  6786  6786 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:44:06.501  6786  6786 D AndroidRuntime: Shutting down VM
+12-10 21:44:15.624  6976  6976 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:44:15.627  6976  6976 I AndroidRuntime: Using default boot image
+12-10 21:44:15.627  6976  6976 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:44:15.699  6976  6976 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:44:16.739  6976  6976 D AndroidRuntime: Shutting down VM
+12-10 21:44:18.057  6998  6998 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:44:18.060  6998  6998 I AndroidRuntime: Using default boot image
+12-10 21:44:18.060  6998  6998 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:44:18.130  6998  6998 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:44:19.148  6998  6998 D AndroidRuntime: Shutting down VM
+12-10 21:44:20.790  6899  6899 D Excel   : Файл успешно сохранён в MediaStore: Отчёт_10_12_2026_21_44.xlsx
+12-10 21:44:23.599  7027  7027 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:44:23.602  7027  7027 I AndroidRuntime: Using default boot image
+12-10 21:44:23.602  7027  7027 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:44:23.689  7027  7027 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:44:24.718  7027  7027 D AndroidRuntime: Shutting down VM
+12-10 21:46:42.346  7280  7280 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:46:42.350  7280  7280 I AndroidRuntime: Using default boot image
+12-10 21:46:42.350  7280  7280 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:46:42.462  7280  7280 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:46:43.532  7280  7280 D AndroidRuntime: Shutting down VM
+12-10 21:46:45.122  7327  7327 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:46:45.126  7327  7327 I AndroidRuntime: Using default boot image
+12-10 21:46:45.127  7327  7327 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:46:45.263  7327  7327 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:46:46.287  7327  7327 D AndroidRuntime: Shutting down VM
+12-10 21:46:52.212  7388  7388 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:46:52.215  7388  7388 I AndroidRuntime: Using default boot image
+12-10 21:46:52.215  7388  7388 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:46:52.321  7388  7388 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:46:53.380  7388  7388 D AndroidRuntime: Shutting down VM
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: Ошибка при расчёте: Заполните числовое поле 1.
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: java.lang.IllegalArgumentException: Заполните числовое поле 1.
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.domain.usecase.common.CalculationCommon.parseInputs(CalculationCommon.kt:11)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.view_model.external_screen.external_calc_screen.ExternalCalcViewModel$calculateExternalResult$2.invokeSuspend(ExternalCalcViewModel.kt:54)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:363)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable$default(Cancellable.kt:21)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:88)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:123)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:52)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.BuildersKt.launch(Unknown Source:1)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:43)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.BuildersKt.launch$default(Unknown Source:1)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.view_model.external_screen.external_calc_screen.ExternalCalcViewModel.calculateExternalResult(ExternalCalcViewModel.kt:50)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.ui.external_screen.external_calc.ExternalFilterCalcScreenKt.ExternalFilterCalcScreen$lambda$46$lambda$45$lambda$38$lambda$37$lambda$36$lambda$35$lambda$34(ExternalFilterCalcScreen.kt:125)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.ui.external_screen.external_calc.ExternalFilterCalcScreenKt.$r8$lambda$UePedrJQjPKlgXrft06zzhan8M8(Unknown Source:0)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.ui.external_screen.external_calc.ExternalFilterCalcScreenKt$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.components.CustomButtonKt.GradientConfirmButton2$lambda$11$lambda$10(CustomButton.kt:159)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.components.CustomButtonKt.$r8$lambda$qYnIUfREGDOW4t4I1qkmDmR4doA(Unknown Source:0)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at com.calculation.tipcalculation.presentation.components.CustomButtonKt$$ExternalSyntheticLambda5.invoke(D8$$SyntheticClass:0)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke-k-4lQ0M(Clickable.kt:699)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.foundation.ClickableNode$clickPointerInput$3.invoke(Clickable.kt:693)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.foundation.gestures.TapGestureDetectorKt$detectTapAndPress$2$1.invokeSuspend(TapGestureDetector.kt:266)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:175)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:164)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:466)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl(CancellableContinuationImpl.kt:500)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$default(CancellableContinuationImpl.kt:489)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at kotlinx.coroutines.CancellableContinuationImpl.resumeWith(CancellableContinuationImpl.kt:364)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine.offerPointerEvent(SuspendingPointerInputFilter.kt:830)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.dispatchPointerEvent(SuspendingPointerInputFilter.kt:698)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl.onPointerEvent-H0pRuoY(SuspendingPointerInputFilter.kt:724)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.foundation.AbstractClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1159)
+12-10 21:46:54.339  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:117)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2370)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2320)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2191)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3122)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2803)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:458)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:1980)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.app.Activity.dispatchTouchEvent(Activity.java:4533)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:416)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.View.dispatchPointerEvent(View.java:16729)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:7947)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7710)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7106)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7295)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7352)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:7163)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:7129)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:7137)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:7110)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:10214)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:10165)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:10134)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:10356)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:295)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.os.MessageQueue.nativePollOnce(Native Method)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.os.MessageQueue.next(MessageQueue.java:346)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.os.Looper.loopOnce(Looper.java:189)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.os.Looper.loop(Looper.java:317)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at java.lang.reflect.Method.invoke(Native Method)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-10 21:46:54.340  7179  7179 E ExternalCalcViewModel: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+12-10 21:47:04.141  7519  7519 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:04.145  7519  7519 I AndroidRuntime: Using default boot image
+12-10 21:47:04.145  7519  7519 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:04.236  7519  7519 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:05.275  7519  7519 D AndroidRuntime: Shutting down VM
+12-10 21:47:07.527  7639  7639 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:07.530  7639  7639 I AndroidRuntime: Using default boot image
+12-10 21:47:07.530  7639  7639 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:07.637  7639  7639 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:08.672  7639  7639 D AndroidRuntime: Shutting down VM
+12-10 21:47:10.762  7756  7756 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:10.765  7756  7756 I AndroidRuntime: Using default boot image
+12-10 21:47:10.765  7756  7756 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:10.869  7756  7756 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:11.909  7756  7756 D AndroidRuntime: Shutting down VM
+12-10 21:47:14.003  7866  7866 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:14.006  7866  7866 I AndroidRuntime: Using default boot image
+12-10 21:47:14.006  7866  7866 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:14.115  7866  7866 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:15.141  7866  7866 D AndroidRuntime: Shutting down VM
+12-10 21:47:17.231  7978  7978 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:17.234  7978  7978 I AndroidRuntime: Using default boot image
+12-10 21:47:17.234  7978  7978 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:17.336  7978  7978 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:18.360  7978  7978 D AndroidRuntime: Shutting down VM
+12-10 21:47:20.460  8094  8094 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:20.462  8094  8094 I AndroidRuntime: Using default boot image
+12-10 21:47:20.463  8094  8094 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:20.571  8094  8094 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:21.592  8094  8094 D AndroidRuntime: Shutting down VM
+12-10 21:47:23.692  8207  8207 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:23.696  8207  8207 I AndroidRuntime: Using default boot image
+12-10 21:47:23.696  8207  8207 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:23.798  8207  8207 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:24.817  8207  8207 D AndroidRuntime: Shutting down VM
+12-10 21:47:26.903  8365  8365 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:26.906  8365  8365 I AndroidRuntime: Using default boot image
+12-10 21:47:26.906  8365  8365 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:27.034  8365  8365 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:28.058  8365  8365 D AndroidRuntime: Shutting down VM
+12-10 21:47:30.169  8526  8526 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:30.173  8526  8526 I AndroidRuntime: Using default boot image
+12-10 21:47:30.173  8526  8526 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:30.304  8526  8526 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:31.332  8526  8526 D AndroidRuntime: Shutting down VM
+12-10 21:47:32.290  7179  7179 D ExternalCalcViewModel: Результат: ExternalResultData(patm=101325.0, tsr=120.0, tasp=20.0, plsr=-250.0, preom=1500.0, speeds=[8.0, 10.0, 12.0], srznach=10.0, sigma=1.3333333333333333, sko=2.0, average=7.497671476376838, calculatedTip=7.497671476376838, tipSize=6.0, aspUsl=12.807951730267098, result=0.0, aspUsl1=12.807951730267098, duslov1=7.497671476376838, vibrNak=6.0, dreal=6.0, vsp2=12.807951730267098, closestDiameter=8.0, firstSuitableDiameter=6.0, suitableDiameters=[4.0, 5.0, 6.0], unsuitableDiameters=[8.0], checkedDiametersList=[(4.0, 5.692422991229821), (5.0, 8.894410923796595), (6.0, 12.807951730267098), (8.0, 22.769691964919286)], selectedVp=12.807951730267098)
+12-10 21:47:33.909  8581  8581 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:33.914  8581  8581 I AndroidRuntime: Using default boot image
+12-10 21:47:33.914  8581  8581 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:34.004  8581  8581 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:35.026  8581  8581 D AndroidRuntime: Shutting down VM
+12-10 21:47:47.289  8670  8670 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:47.297  8670  8670 I AndroidRuntime: Using default boot image
+12-10 21:47:47.297  8670  8670 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:47.446  8670  8670 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:48.477  8670  8670 D AndroidRuntime: Shutting down VM
+12-10 21:47:50.295  8769  8769 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:50.298  8769  8769 I AndroidRuntime: Using default boot image
+12-10 21:47:50.298  8769  8769 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:50.375  8769  8769 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:47:51.398  8769  8769 D AndroidRuntime: Shutting down VM
+12-10 21:47:59.812  8975  8975 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:47:59.814  8975  8975 I AndroidRuntime: Using default boot image
+12-10 21:47:59.814  8975  8975 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:47:59.898  8975  8975 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:48:00.970  8975  8975 D AndroidRuntime: Shutting down VM
+12-10 21:48:02.508  8850  8850 D Excel   : Файл успешно сохранён в MediaStore: Отчёт_10_12_2026_21_47.xlsx
+12-10 21:48:13.433  9029  9029 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-10 21:48:13.436  9029  9029 I AndroidRuntime: Using default boot image
+12-10 21:48:13.436  9029  9029 I AndroidRuntime: Leaving lock profiling enabled
+12-10 21:48:13.505  9029  9029 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-10 21:48:14.531  9029  9029 D AndroidRuntime: Shutting down VM

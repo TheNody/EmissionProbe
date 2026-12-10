@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -44,6 +45,7 @@ fun InternalFilterCalcScreen(
     val filterTips by viewModel.filterTips.collectAsState()
     val savedResult = viewModel.savedResult.collectAsState().value
     val speedCount by viewModel.speedCount.collectAsState()
+    val error by viewModel.error.collectAsState()
     val focusManager = LocalFocusManager.current
 
     val showExitDialog = remember { mutableStateOf(false) }
@@ -154,15 +156,16 @@ fun InternalFilterCalcScreen(
 
                 item {
                     Spacer(modifier = Modifier.height(24.dp))
+                    error?.let { Text(it, color = MaterialTheme.colorScheme.error) }
                     GradientConfirmButton2(
                         modifier = Modifier.navigationBarsPadding(),
                         onClick = {
                             viewModel.calculateInternalResult(
                                 selectedTip = selectedTip,
                                 fieldValues = fields.map { it.value },
-                                speeds = speedValues
+                                speeds = speedValues,
+                                onSuccess = { navController.navigate(Screen.InternalResult.route) }
                             )
-                            navController.navigate(Screen.InternalResult.route)
                         }
                     )
                 }

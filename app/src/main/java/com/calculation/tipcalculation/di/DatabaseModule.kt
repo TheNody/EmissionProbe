@@ -2,6 +2,7 @@ package com.calculation.tipcalculation.di
 
 import android.content.Context
 import androidx.room.Room
+import com.calculation.tipcalculation.data.local.migration.MIGRATION_1_2
 import com.calculation.tipcalculation.data.local.AppDatabase
 import com.calculation.tipcalculation.data.local.dao.ExternalFilterTipDao
 import com.calculation.tipcalculation.data.local.dao.ExternalResultDao
@@ -45,7 +46,7 @@ object DatabaseModule {
             AppDatabase::class.java,
             "app_database"
         )
-            .fallbackToDestructiveMigration(true)
+            .addMigrations(MIGRATION_1_2)
             .build()
     }
 

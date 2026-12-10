@@ -1,6 +1,7 @@
 package com.calculation.tipcalculation.presentation.view_model.external_screen.external_calc_screen
 
 import android.util.Log
+import com.calculation.tipcalculation.domain.usecase.common.CalculationCommon
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.calculation.tipcalculation.domain.model.ExternalResultData
@@ -26,6 +27,7 @@ class ExternalCalcViewModel @Inject constructor(
 
     private val _speedCount = MutableStateFlow(0)
     val speedCount: StateFlow<Int> = _speedCount
+    val error = MutableStateFlow<String?>(null)
 
     val savedResult: StateFlow<ExternalResultData?> = getExternalResultUseCase()
 
@@ -42,17 +44,15 @@ class ExternalCalcViewModel @Inject constructor(
 
     fun calculateExternalResult(
         fieldValues: List<String>,
-        speeds: List<String>
+        speeds: List<String>,
+        onSuccess: () -> Unit = {}
     ) {
         viewModelScope.launch {
             try {
-                val patm = fieldValues.getOrNull(0)?.toDoubleOrNull() ?: 0.0
-                val plsr = fieldValues.getOrNull(1)?.toDoubleOrNull() ?: 0.0
-                val tsr = fieldValues.getOrNull(2)?.toDoubleOrNull() ?: 0.0
-                val tasp = fieldValues.getOrNull(3)?.toDoubleOrNull() ?: 0.0
-                val preom = fieldValues.getOrNull(4)?.toDoubleOrNull() ?: 0.0
-
-                val speedDoubles = speeds.mapNotNull { it.toDoubleOrNull() }
+                error.value = null
+                require(fieldValues.size == 5) { "Заполните все параметры." }
+                val (patm, plsr, tsr, tasp, preom) = CalculationCommon.parseInputs(fieldValues)
+                val speedDoubles = CalculationCommon.parseInputs(speeds)
 
                 val result = externalCalculationUseCase.calculateExternal(
                     speeds = speedDoubles,
@@ -66,8 +66,10 @@ class ExternalCalcViewModel @Inject constructor(
                 Log.d("ExternalCalcViewModel", "Результат: $result")
 
                 setExternalResultUseCase(result)
+                onSuccess()
 
             } catch (e: Exception) {
+                error.value = e.message ?: "Проверьте исходные данные."
                 Log.e("ExternalCalcViewModel", "Ошибка при расчёте: ${e.message}", e)
             }
         }

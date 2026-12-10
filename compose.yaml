@@ -1,18 +1,7 @@
 services:
-  emissionprobe:
-    build: .
-    image: emissionprobe:2026.12
-    ports:
-      - "127.0.0.1:8080:8080"
+  android-build:
+    build:
+      context: .
+      target: builder
     volumes:
-      - emissionprobe-data:/data
-    restart: unless-stopped
-    read_only: true
-    tmpfs:
-      - /tmp
-    security_opt:
-      - no-new-privileges:true
-    cap_drop:
-      - ALL
-volumes:
-  emissionprobe-data:
+      - ./deliverables:/artifacts
