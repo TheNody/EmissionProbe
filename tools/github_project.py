@@ -5,6 +5,7 @@ import subprocess
 import sys
 import urllib.request
 import urllib.error
+from urllib.parse import quote
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -64,6 +65,11 @@ def main():
     links=[]
     for t in tasks:
         title=f'[{t["id"]}] {t["title"]}'
+        refs=[]
+        for value in t['artifact'].split(';'):
+            path=value.strip()
+            if (ROOT/path).exists():
+                refs.append(f'[{path}](https://github.com/{REPO}/blob/feature/TASK-05-portable-mvp/{quote(path)})')
         body=f'''Требования: {', '.join(t['requirements']) or 'Организационный результат'}
 Контрольная точка: КТ-{t['milestone']}
 Плановая зона ответственности: {t['owner']}. Назначение не подтверждает личное авторство реализации.
@@ -76,6 +82,7 @@ def main():
 {t['acceptance']}
 
 Подтверждение: `{t['artifact']}` в репозитории.
+Ссылки на результаты: {'; '.join(refs) or 'Открытый результат: требуется выполнить приёмку.'}
 Текущий статус: {t['status']}.
 '''
         found=next((x for x in existing if x['title']==title),None)

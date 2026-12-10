@@ -1,0 +1,54 @@
+{
+  "executed_at": "2026-12-10T20:32:42.147097+03:00",
+  "status": "PASS",
+  "files": [
+    {
+      "file": "Итоговый_отчёт.docx",
+      "tables": 29,
+      "paragraphs": 162,
+      "placeholders": 0
+    },
+    {
+      "file": "Итоговый_отчёт.pdf",
+      "pages": 32,
+      "outside_page": [],
+      "empty_pages": []
+    },
+    {
+      "file": "Техническое_задание_1.0.docx",
+      "tables": 3,
+      "paragraphs": 55,
+      "placeholders": 0
+    },
+    {
+      "file": "Техническое_задание_1.0.pdf",
+      "pages": 7,
+      "outside_page": [],
+      "empty_pages": []
+    },
+    {
+      "file": "Текст_выступления.docx",
+      "tables": 1,
+      "paragraphs": 58,
+      "placeholders": 0
+    },
+    {
+      "file": "Текст_выступления.pdf",
+      "pages": 7,
+      "outside_page": [],
+      "empty_pages": []
+    },
+    {
+      "file": "Презентация_12_слайдов.pptx",
+      "slides": 12,
+      "notes_on_every_slide": true,
+      "embedded_video_identical": true
+    },
+    {
+      "file": "Презентация_12_слайдов.pdf",
+      "pages": 12,
+      "outside_page": [],
+      "empty_pages": []
+    }
+  ]
+}
