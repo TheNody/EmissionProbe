@@ -1,40 +1,40 @@
 {
-  "executed_at": "2026-12-10T20:32:42.147097+03:00",
+  "executed_at": "2026-12-10T21:51:54.498249+03:00",
   "status": "PASS",
   "files": [
     {
       "file": "Итоговый_отчёт.docx",
-      "tables": 29,
-      "paragraphs": 162,
+      "tables": 19,
+      "paragraphs": 127,
       "placeholders": 0
     },
     {
       "file": "Итоговый_отчёт.pdf",
-      "pages": 32,
+      "pages": 20,
       "outside_page": [],
       "empty_pages": []
     },
     {
       "file": "Техническое_задание_1.0.docx",
-      "tables": 3,
-      "paragraphs": 55,
+      "tables": 1,
+      "paragraphs": 34,
       "placeholders": 0
     },
     {
       "file": "Техническое_задание_1.0.pdf",
-      "pages": 7,
+      "pages": 5,
       "outside_page": [],
       "empty_pages": []
     },
     {
       "file": "Текст_выступления.docx",
       "tables": 1,
-      "paragraphs": 58,
+      "paragraphs": 50,
       "placeholders": 0
     },
     {
       "file": "Текст_выступления.pdf",
-      "pages": 7,
+      "pages": 5,
       "outside_page": [],
       "empty_pages": []
     },

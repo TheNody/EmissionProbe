@@ -1,0 +1,249 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.33kB 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/eclipse-temurin:17-jdk-jammy
+#2 DONE 2.7s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 146B 0.0s done
+#3 DONE 0.0s
+
+#4 [builder  1/10] FROM docker.io/library/eclipse-temurin:17-jdk-jammy@sha256:8fa8154a51eb54bcc7d2579576ed1003beeb81e1efd6b9b2e2bee92d3e42ece3
+#4 resolve docker.io/library/eclipse-temurin:17-jdk-jammy@sha256:8fa8154a51eb54bcc7d2579576ed1003beeb81e1efd6b9b2e2bee92d3e42ece3 0.0s done
+#4 sha256:10bf86cf9a4c39463bb5c89fe66022c7ed5f60a6fa7c8a71389df58c2434449d 0B / 2.46kB 0.2s
+#4 sha256:11947ee4c8b48f35955ac63cedf77fe1c44f37ab1d96b1948e308e75c52e175a 0B / 158B 0.2s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 0B / 146.12MB 0.2s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 0B / 20.68MB 0.2s
+#4 sha256:10bf86cf9a4c39463bb5c89fe66022c7ed5f60a6fa7c8a71389df58c2434449d 2.46kB / 2.46kB 0.2s done
+#4 sha256:11947ee4c8b48f35955ac63cedf77fe1c44f37ab1d96b1948e308e75c52e175a 158B / 158B 0.3s done
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 0B / 30.07MB 0.2s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 4.11MB 1.0s done
+#5 DONE 1.1s
+
+#4 [builder  1/10] FROM docker.io/library/eclipse-temurin:17-jdk-jammy@sha256:8fa8154a51eb54bcc7d2579576ed1003beeb81e1efd6b9b2e2bee92d3e42ece3
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 7.34MB / 146.12MB 1.8s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 1.05MB / 20.68MB 2.6s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 2.10MB / 20.68MB 2.7s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 14.68MB / 146.12MB 3.0s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 3.15MB / 20.68MB 3.0s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 4.19MB / 20.68MB 3.2s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 0B / 30.07MB 5.9s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 5.24MB / 20.68MB 6.4s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 6.29MB / 20.68MB 6.5s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 7.34MB / 20.68MB 6.7s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 8.39MB / 20.68MB 7.0s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 22.02MB / 146.12MB 7.3s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 9.44MB / 20.68MB 7.1s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 10.49MB / 20.68MB 7.4s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 11.53MB / 20.68MB 7.6s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 2.10MB / 30.07MB 7.6s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 12.58MB / 20.68MB 7.9s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 13.63MB / 20.68MB 8.0s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 14.68MB / 20.68MB 8.3s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 29.36MB / 146.12MB 8.6s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 15.73MB / 20.68MB 8.5s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 16.78MB / 20.68MB 8.8s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 17.83MB / 20.68MB 9.1s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 4.19MB / 30.07MB 8.9s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 18.87MB / 20.68MB 9.2s
+#4 sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 20.68MB / 20.68MB 9.5s done
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 36.70MB / 146.12MB 10.0s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 6.29MB / 30.07MB 9.8s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 8.39MB / 30.07MB 10.4s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 44.04MB / 146.12MB 11.0s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 10.49MB / 30.07MB 11.2s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 51.38MB / 146.12MB 11.9s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 12.58MB / 30.07MB 11.8s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 14.68MB / 30.07MB 12.2s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 58.72MB / 146.12MB 12.8s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 16.78MB / 30.07MB 12.8s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 18.87MB / 30.07MB 13.3s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 66.06MB / 146.12MB 14.0s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 20.97MB / 30.07MB 13.7s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 23.07MB / 30.07MB 14.0s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 25.17MB / 30.07MB 14.5s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 73.40MB / 146.12MB 14.9s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 27.26MB / 30.07MB 14.8s
+#4 sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 30.07MB / 30.07MB 15.3s done
+#4 extracting sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 80.74MB / 146.12MB 15.8s
+#4 extracting sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 0.4s done
+#4 extracting sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe
+#4 extracting sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe 0.4s done
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 88.08MB / 146.12MB 16.6s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 95.42MB / 146.12MB 17.3s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 102.76MB / 146.12MB 17.9s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 110.10MB / 146.12MB 18.5s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 117.44MB / 146.12MB 19.1s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 124.78MB / 146.12MB 19.7s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 134.22MB / 146.12MB 20.5s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 141.56MB / 146.12MB 21.1s
+#4 sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 146.12MB / 146.12MB 21.5s done
+#4 extracting sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330
+#4 extracting sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330 0.9s done
+#4 DONE 22.5s
+
+#4 [builder  1/10] FROM docker.io/library/eclipse-temurin:17-jdk-jammy@sha256:8fa8154a51eb54bcc7d2579576ed1003beeb81e1efd6b9b2e2bee92d3e42ece3
+#4 extracting sha256:11947ee4c8b48f35955ac63cedf77fe1c44f37ab1d96b1948e308e75c52e175a 0.0s done
+#4 extracting sha256:10bf86cf9a4c39463bb5c89fe66022c7ed5f60a6fa7c8a71389df58c2434449d done
+#4 DONE 22.5s
+
+#6 [builder  2/10] RUN apt-get update && apt-get install -y --no-install-recommends curl unzip && rm -rf /var/lib/apt/lists/*
+#6 0.582 Get:1 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+#6 0.699 Get:2 http://archive.ubuntu.com/ubuntu jammy InRelease [270 kB]
+#6 0.839 Get:3 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [8,311 kB]
+#6 1.399 Get:4 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+#6 1.635 Get:5 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+#6 1.836 Get:6 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1,378 kB]
+#6 1.876 Get:7 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages [1,792 kB]
+#6 2.029 Get:8 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [4,656 kB]
+#6 2.498 Get:9 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
+#6 2.503 Get:10 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [110 kB]
+#6 2.547 Get:11 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
+#6 4.213 Get:12 http://archive.ubuntu.com/ubuntu jammy/restricted amd64 Packages [164 kB]
+#6 4.224 Get:13 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4,975 kB]
+#6 4.636 Get:14 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [8,613 kB]
+#6 5.277 Get:15 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1,677 kB]
+#6 5.406 Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
+#6 5.415 Get:17 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
+#6 5.421 Get:18 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
+#6 5.533 Fetched 50.3 MB in 5s (9,384 kB/s)
+#6 5.533 Reading package lists...
+#6 6.208 Reading package lists...
+#6 6.880 Building dependency tree...
+#6 7.005 Reading state information...
+#6 7.111 curl is already the newest version (7.81.0-1ubuntu1.30).
+#6 7.111 Suggested packages:
+#6 7.111   zip
+#6 7.127 The following NEW packages will be installed:
+#6 7.127   unzip
+#6 7.610 0 upgraded, 1 newly installed, 0 to remove and 24 not upgraded.
+#6 7.610 Need to get 175 kB of archives.
+#6 7.610 After this operation, 386 kB of additional disk space will be used.
+#6 7.610 Get:1 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 unzip amd64 6.0-26ubuntu3.2 [175 kB]
+#6 7.981 debconf: delaying package configuration, since apt-utils is not installed
+#6 7.999 Fetched 175 kB in 1s (224 kB/s)
+#6 8.013 Selecting previously unselected package unzip.
+#6 8.013 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 8182 files and directories currently installed.)
+#6 8.017 Preparing to unpack .../unzip_6.0-26ubuntu3.2_amd64.deb ...
+#6 8.019 Unpacking unzip (6.0-26ubuntu3.2) ...
+#6 8.043 Setting up unzip (6.0-26ubuntu3.2) ...
+#6 DONE 8.4s
+
+#7 [builder  3/10] RUN mkdir -p /opt/android-sdk/cmdline-tools && curl -fsSL https://dl.google.com/android/repository/commandlinetools-linux-13114758_latest.zip -o /tmp/tools.zip && unzip -q /tmp/tools.zip -d /opt/android-sdk/cmdline-tools && mv /opt/android-sdk/cmdline-tools/cmdline-tools /opt/android-sdk/cmdline-tools/latest
+#7 DONE 15.7s
+
+#8 [builder  4/10] RUN yes | sdkmanager --licenses >/dev/null
+#8 DONE 2.3s
+
+#9 [builder  5/10] RUN sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools' >/dev/null
+#9 DONE 16.0s
+
+#10 [builder  6/10] WORKDIR /workspace
+#10 DONE 0.1s
+
+#11 [builder  7/10] COPY gradle gradle
+#11 DONE 0.0s
+
+#12 [builder  8/10] COPY gradle.properties settings.gradle.kts build.gradle.kts ./
+#12 DONE 0.0s
+
+#13 [builder  9/10] COPY app app
+#13 DONE 0.1s
+
+#14 [builder 10/10] RUN java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain --no-daemon --max-workers=2 assembleDebug testDebugUnitTest
+#14 0.181 Downloading https://services.gradle.org/distributions/gradle-8.14.3-bin.zip
+#14 3.571 .............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%..............100%
+#14 17.05 
+#14 17.05 Welcome to Gradle 8.14.3!
+#14 17.05 
+#14 17.05 Here are the highlights of this release:
+#14 17.05  - Java 24 support
+#14 17.05  - GraalVM Native Image toolchain selection
+#14 17.05  - Enhancements to test reporting
+#14 17.05  - Build Authoring improvements
+#14 17.05 
+#14 17.05 For more details see https://docs.gradle.org/8.14.3/release-notes.html
+#14 17.05 
+#14 17.05 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+#14 17.75 Daemon will be stopped at the end of the build 
+#14 107.8 > Task :app:preBuild UP-TO-DATE
+#14 107.8 > Task :app:preDebugBuild UP-TO-DATE
+#14 107.8 > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+#14 107.8 > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+#14 137.8 > Task :app:checkDebugAarMetadata
+#14 144.8 > Task :app:generateDebugResValues
+#14 144.8 > Task :app:mapDebugSourceSetPaths
+#14 144.8 > Task :app:generateDebugResources
+#14 145.5 > Task :app:packageDebugResources
+#14 145.5 > Task :app:mergeDebugResources
+#14 145.8 > Task :app:createDebugCompatibleScreenManifests
+#14 145.8 > Task :app:extractDeepLinksDebug
+#14 145.8 > Task :app:parseDebugLocalResources
+#14 145.9 > Task :app:processDebugMainManifest
+#14 146.0 > Task :app:processDebugManifest
+#14 156.9 > Task :app:processDebugManifestForPackage
+#14 156.9 > Task :app:javaPreCompileDebug
+#14 158.0 > Task :app:mergeDebugShaders
+#14 158.0 > Task :app:compileDebugShaders NO-SOURCE
+#14 158.0 > Task :app:generateDebugAssets UP-TO-DATE
+#14 158.1 > Task :app:mergeDebugAssets
+#14 158.1 > Task :app:compressDebugAssets
+#14 158.1 > Task :app:desugarDebugFileDependencies
+#14 158.2 > Task :app:processDebugResources
+#14 161.8 > Task :app:checkDebugDuplicateClasses
+#14 186.3 > Task :app:kspDebugKotlin
+#14 205.8 > Task :app:mergeExtDexDebug
+#14 236.0 > Task :app:mergeLibDexDebug
+#14 236.0 > Task :app:mergeDebugJniLibFolders
+#14 236.2 > Task :app:mergeDebugNativeLibs
+#14 236.2 
+#14 236.2 > Task :app:stripDebugDebugSymbols
+#14 236.2 Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so. Run with --info option to learn more.
+#14 236.7 
+#14 236.7 > Task :app:validateSigningDebug
+#14 236.7 > Task :app:writeDebugAppMetadata
+#14 236.7 > Task :app:writeDebugSigningConfigVersions
+#14 236.7 > Task :app:preDebugUnitTestBuild UP-TO-DATE
+#14 236.7 > Task :app:javaPreCompileDebugUnitTest
+#14 248.5 > Task :app:compileDebugKotlin
+#14 257.7 > Task :app:compileDebugJavaWithJavac
+#14 258.3 > Task :app:hiltAggregateDepsDebug
+#14 262.1 > Task :app:hiltJavaCompileDebug
+#14 262.1 > Task :app:processDebugJavaRes
+#14 262.2 > Task :app:transformDebugClassesWithAsm
+#14 265.2 > Task :app:mergeDebugJavaResource
+#14 265.3 > Task :app:dexBuilderDebug
+#14 265.4 > Task :app:mergeDebugGlobalSynthetics
+#14 265.5 > Task :app:bundleDebugClassesToRuntimeJar
+#14 265.5 > Task :app:mergeProjectDexDebug
+#14 265.6 > Task :app:bundleDebugClassesToCompileJar
+#14 267.3 > Task :app:packageDebug
+#14 267.3 > Task :app:createDebugApkListingFileRedirect
+#14 267.3 > Task :app:assembleDebug
+#14 267.6 > Task :app:kspDebugUnitTestKotlin
+#14 268.2 > Task :app:compileDebugUnitTestKotlin
+#14 268.2 > Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+#14 268.3 > Task :app:hiltAggregateDepsDebugUnitTest
+#14 268.3 > Task :app:hiltJavaCompileDebugUnitTest NO-SOURCE
+#14 268.3 > Task :app:processDebugUnitTestJavaRes
+#14 268.3 > Task :app:transformDebugUnitTestClassesWithAsm
+#14 269.6 > Task :app:testDebugUnitTest
+#14 269.6 
+#14 269.6 BUILD SUCCESSFUL in 4m 29s
+#14 269.6 49 actionable tasks: 49 executed
+#14 DONE 270.2s
+
+#15 [apk 1/1] COPY --from=builder /workspace/app/build/outputs/apk/debug/app-debug.apk /EmissionProbe-1.1.0-debug.apk
+#15 DONE 0.0s
+
+#16 exporting to client directory
+#16 copying files 51B
+#16 copying files 23.33MB 0.2s done
+#16 DONE 0.2s
