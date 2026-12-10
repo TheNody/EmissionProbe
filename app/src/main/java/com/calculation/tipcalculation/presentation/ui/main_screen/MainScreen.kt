@@ -30,7 +30,7 @@ fun MainScreen(
         onTabSelected = onTabSelected
     ) {
         MainTopBar(
-            title = "ООО «Аналитика»",
+            title = "EmissionProbe",
             icon = Icons.Default.Search,
             contentDescription = "Поиск",
             onIconClick = { /* TODO */ }

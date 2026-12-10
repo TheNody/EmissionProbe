@@ -1,9 +1,15 @@
-FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
-ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 EMISSIONPROBE_DB=/data/emissionprobe.sqlite3
-WORKDIR /app
-RUN groupadd --gid 10001 app && useradd --uid 10001 --gid app --no-create-home app && mkdir /data && chown app:app /data
-COPY --chown=app:app mvp ./mvp
-USER 10001:10001
-EXPOSE 8080
-HEALTHCHECK --interval=10s --timeout=3s --start-period=5s --retries=3 CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=2)"
-CMD ["python", "-m", "mvp.server", "--host", "0.0.0.0", "--port", "8080"]
+FROM eclipse-temurin:17-jdk-jammy AS builder
+ENV ANDROID_HOME=/opt/android-sdk ANDROID_SDK_ROOT=/opt/android-sdk GRADLE_USER_HOME=/gradle-cache
+RUN apt-get update && apt-get install -y --no-install-recommends curl unzip && rm -rf /var/lib/apt/lists/*
+RUN mkdir -p /opt/android-sdk/cmdline-tools && curl -fsSL https://dl.google.com/android/repository/commandlinetools-linux-13114758_latest.zip -o /tmp/tools.zip && unzip -q /tmp/tools.zip -d /opt/android-sdk/cmdline-tools && mv /opt/android-sdk/cmdline-tools/cmdline-tools /opt/android-sdk/cmdline-tools/latest
+ENV PATH="/opt/android-sdk/cmdline-tools/latest/bin:/opt/android-sdk/platform-tools:${PATH}"
+RUN yes | sdkmanager --licenses >/dev/null
+RUN sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools' >/dev/null
+WORKDIR /workspace
+COPY gradle gradle
+COPY gradle.properties settings.gradle.kts build.gradle.kts ./
+COPY app app
+RUN java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain --no-daemon --max-workers=2 assembleDebug testDebugUnitTest
+CMD ["sh", "-c", "cp /workspace/app/build/outputs/apk/debug/app-debug.apk /artifacts/EmissionProbe-1.1.0-debug.apk"]
+FROM scratch AS apk
+COPY --from=builder /workspace/app/build/outputs/apk/debug/app-debug.apk /EmissionProbe-1.1.0-debug.apk

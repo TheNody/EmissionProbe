@@ -1,6 +1,7 @@
 package com.calculation.tipcalculation.presentation.view_model.internal_screen.internal_calc_screen
 
 import android.util.Log
+import com.calculation.tipcalculation.domain.usecase.common.CalculationCommon
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.asFlow
 import androidx.lifecycle.viewModelScope
@@ -30,6 +31,7 @@ class InternalCalcViewModel @Inject constructor(
 
     private val _speedCount = MutableStateFlow(0)
     val speedCount: StateFlow<Int> = _speedCount
+    val error = MutableStateFlow<String?>(null)
 
     private val _filterTips = MutableStateFlow<List<FilterTip>>(emptyList())
     val filterTips: StateFlow<List<FilterTip>> = _filterTips
@@ -63,11 +65,14 @@ class InternalCalcViewModel @Inject constructor(
     fun calculateInternalResult(
         selectedTip: Double?,
         fieldValues: List<String>,
-        speeds: List<String>
+        speeds: List<String>,
+        onSuccess: () -> Unit = {}
     ) {
         viewModelScope.launch {
+            try {
+            error.value = null
             if (selectedTip == null) {
-                Log.d("InternalCalcViewModel", "Наконечник не выбран")
+                error.value = "Выберите наконечник."
                 return@launch
             }
 
@@ -79,13 +84,13 @@ class InternalCalcViewModel @Inject constructor(
 
             val inputValid = listOf(patm, tsr, tasp, plsr, preom).all { it != null }
             if (!inputValid) {
-                Log.d("InternalCalcViewModel", "Некорректные входные данные")
+                error.value = "Заполните все числовые поля."
                 return@launch
             }
 
-            val speedValues = speeds.mapNotNull { it.toDoubleOrNull() }
+            val speedValues = CalculationCommon.parseInputs(speeds)
             if (speedValues.isEmpty()) {
-                Log.d("InternalCalcViewModel", "Скорости не введены")
+                error.value = "Введите скорости."
                 return@launch
             }
 
@@ -100,7 +105,7 @@ class InternalCalcViewModel @Inject constructor(
             )
 
             val srznach = speedValues.average()
-            val averageTip = if (srznach > 0) 24 / kotlin.math.sqrt(srznach) else 0.0
+            val averageTip = selectedTip * kotlin.math.sqrt(20.0 / vp)
 
             Log.d("InternalCalcViewModel", "Средняя скорость: $srznach м/с")
             Log.d("InternalCalcViewModel", "Идеальный наконечник: $averageTip")
@@ -121,8 +126,12 @@ class InternalCalcViewModel @Inject constructor(
             )
 
             setInternalResultUseCase(result)
+            onSuccess()
 
             Log.d("InternalCalcViewModel", "Результат вычисления установлен")
+            } catch (e: IllegalArgumentException) {
+                error.value = e.message ?: "Проверьте исходные данные."
+            }
         }
     }
 }

@@ -4,7 +4,20 @@ import kotlin.math.pow
 import kotlin.math.sqrt
 
 object CalculationCommon {
-    fun calculateAverage(speeds: List<Double>) = speeds.average()
+    const val MODEL_VERSION = "dry-ideal-gas-v1"
+
+    fun parseInputs(values: List<String>): List<Double> = values.mapIndexed { i, text ->
+        val value = text.trim().replace(',', '.').toDoubleOrNull()
+        require(value != null && value.isFinite()) { "Заполните числовое поле ${i + 1}." }
+        value
+    }
+
+    fun calculateAverage(speeds: List<Double>): Double {
+        require(speeds.isNotEmpty() && speeds.size <= 100 && speeds.all { it.isFinite() && it > 0 && it <= 200 }) {
+            "Введите от 1 до 100 скоростей в диапазоне 0–200 м/с (ноль не допускается)."
+        }
+        return speeds.average()
+    }
 
     fun calculateSigma(values: List<Double>, srznach: Double): Double =
         if (values.size > 1)
@@ -30,13 +43,13 @@ object CalculationCommon {
         preomValue: Double,
         srznach: Double
     ): Double {
-        if ((273 + tsrValue) == 0.0 ||
-            (patmValue - preomValue) == 0.0 ||
-            (1.293 * (patmValue - preomValue)) <= 0
-        ) return 0.0
-
-        return 0.00245 * diameter.pow(2) * srznach *
-                ((patmValue + plsrValue) / (273 + tsrValue)) *
-                sqrt((1.293 * (273 + taspValue)) / (1.293 * (patmValue - preomValue)))
+        require(listOf(diameter, patmValue, plsrValue, tsrValue, taspValue, preomValue, srznach).all { it.isFinite() }) { "Все значения должны быть конечными числами." }
+        require(diameter > 0 && diameter <= 50 && srznach > 0 && srznach <= 200) { "Проверьте диаметр и скорость." }
+        require(patmValue in 50000.0..120000.0 && preomValue >= 0 && patmValue - preomValue > 0 && patmValue + plsrValue > 0) { "Проверьте давления: абсолютные давления должны быть положительными." }
+        require(tsrValue in -100.0..1000.0 && taspValue in -100.0..200.0) { "Температура вне допустимого диапазона." }
+        // d in mm, pressure in Pa, temperature in Celsius, output in l/min.
+        return 0.015 * kotlin.math.PI * diameter.pow(2) * srznach *
+            (patmValue + plsrValue) / (patmValue - preomValue) *
+            (273.15 + taspValue) / (273.15 + tsrValue)
     }
 }

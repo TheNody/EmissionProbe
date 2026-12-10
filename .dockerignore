@@ -1,11 +1,13 @@
 .git
-app
-gradle
 .gradle
+app/build
+build
+local.properties
 deliverables
 docs
-tests
 tools
+mvp
+tests
 data
 **/__pycache__
 *.zip

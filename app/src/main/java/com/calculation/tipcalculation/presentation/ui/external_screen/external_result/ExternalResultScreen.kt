@@ -78,18 +78,11 @@ fun ExternalResultScreen(
 
                             ResultText("Средняя скорость", "%.2f м/с".format(it.srznach))
                             ResultText("СКО", "%.3f".format(it.sko))
-                            ResultText("Σ отклонений", "%.2f".format(it.sigma))
-                            ResultText("Идеальный d", "%.2f".format(it.average))
-                            ResultText("Рассчитанный наконечник", "%.2f".format(it.calculatedTip))
-                            ResultText("Размер наконечника", "%.2f".format(it.tipSize))
-                            ResultText("Vp выбранного", "%.2f".format(it.selectedVp))
-                            ResultText("Vp усл.", "%.2f".format(it.aspUsl))
-                            ResultText("P асп, мм вод. ст. ВП-20", "%.2f".format(it.result))
-                            ResultText("Vp усл. 1", "%.2f".format(it.aspUsl1))
-                            ResultText("d усл. 2", "%.2f".format(it.duslov1))
-                            ResultText("Выбранный наконечник", "%.2f".format(it.vibrNak))
-                            ResultText("d реальный", "%.2f".format(it.dreal))
-                            ResultText("Vp усл. 2", "%.2f".format(it.vsp2))
+                            ResultText("Дисперсия среднего", "%.2f".format(it.sigma))
+                            ResultText("Максимальный d при 20 л/мин", "%.2f".format(it.average))
+                            ResultText("Расход выбранного, л/мин", "%.2f".format(it.selectedVp))
+                            ResultText("Подобранный наконечник, мм", "%.2f".format(it.firstSuitableDiameter))
+                            if (it.firstSuitableDiameter == 0.0) Text("Нет подходящего наконечника при пределе 20 л/мин", color = MaterialTheme.colorScheme.error)
 
                             Spacer(modifier = Modifier.height(24.dp))
 

@@ -14,13 +14,14 @@ fun InputFieldWithSpacer(
     onValueChange: (String) -> Unit,
     placeholder: String,
     focusRequester: FocusRequester,
-    onDone: () -> Unit
+    onDone: () -> Unit,
+    modifier: Modifier = Modifier
 ) {
     InnerShadowBoxWithNegative(
         value = value,
         onValueChange = onValueChange,
         placeholder = placeholder,
-        modifier = Modifier.focusRequester(focusRequester),
+        modifier = modifier.focusRequester(focusRequester),
         onDone = onDone
     )
     Spacer(modifier = Modifier.height(12.dp))
@@ -32,13 +33,14 @@ fun InputFieldWithSpacerPositiveOnly(
     onValueChange: (String) -> Unit,
     placeholder: String,
     focusRequester: FocusRequester,
-    onDone: () -> Unit
+    onDone: () -> Unit,
+    modifier: Modifier = Modifier
 ) {
     InnerShadowBox(
         value = value,
         onValueChange = onValueChange,
         placeholder = placeholder,
-        modifier = Modifier.focusRequester(focusRequester),
+        modifier = modifier.focusRequester(focusRequester),
         onDone = onDone
     )
     Spacer(modifier = Modifier.height(12.dp))

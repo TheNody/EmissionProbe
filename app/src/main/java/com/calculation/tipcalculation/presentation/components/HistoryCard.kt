@@ -29,7 +29,7 @@ fun InternalHistoryCard(item: InternalResultHistory) {
 
     ResultText("Средняя скорость", "%.4f м/с".format(item.averageSpeed))
     ResultText("Идеальный наконечник", "%.4f".format(item.averageTip))
-    ResultText("Vp выбранного", "%.4f м/с".format(item.vp))
+    ResultText("Расход выбранного, л/мин", "%.4f м/с".format(item.vp))
 }
 
 @Composable
@@ -50,20 +50,11 @@ fun ExternalHistoryCard(item: ExternalResultHistory) {
 
     ResultText("Средняя скорость", "%.2f м/с".format(item.srznach))
     ResultText("СКО", "%.3f".format(item.sko))
-    ResultText("Σ отклонений", "%.2f".format(item.sigma))
-    ResultText("Идеальный d", "%.2f".format(item.average))
-    ResultText("Рассчитанный наконечник", "%.2f".format(item.calculatedTip))
-    ResultText("Размер наконечника", "%.2f".format(item.tipSize))
-    ResultText("Vp выбранного", "%.2f".format(item.selectedVp))
-    ResultText("Vp усл.", "%.2f".format(item.aspUsl))
-    ResultText("P асп, мм вод. ст. ВП-20", "%.2f".format(item.result))
-    ResultText("Vp усл. 1", "%.2f".format(item.aspUsl1))
-    ResultText("d усл. 2", "%.2f".format(item.duslov1))
-    ResultText("Выбранный наконечник", "%.2f".format(item.vibrNak))
-    ResultText("d реальный", "%.2f".format(item.dreal))
-    ResultText("Vp усл. 2", "%.2f".format(item.vsp2))
+    ResultText("Дисперсия среднего", "%.2f".format(item.sigma))
+    ResultText("Максимальный d при 20 л/мин", "%.2f".format(item.average))
+    ResultText("Расход выбранного, л/мин", "%.2f".format(item.selectedVp))
     ResultText("Ближайший к идеальному", "%.2f".format(item.closestDiameter))
-    ResultText("Первый подходящий", "%.2f".format(item.firstSuitableDiameter))
+    ResultText("Подобранный наконечник, мм", "%.2f".format(item.firstSuitableDiameter))
 
     Spacer(modifier = Modifier.height(16.dp))
     Text("Проверенные диаметры и Vp", style = Typography.headlineSmall)
