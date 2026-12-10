@@ -1,27 +1,22 @@
 {
-  "checked_at": "2026-12-10T20:35:59.512802+03:00",
-  "pull_request": "https://github.com/TheNody/EmissionProbe/pull/16",
-  "number": 16,
-  "head_sha": "4bb3b3856dceb1f584d7e796c0f88e1d3cb47fcc",
-  "runs": [
+  "checked_at": "2026-12-10T22:01:00.778621+03:00",
+  "platform": "Native Android APK",
+  "pull_request": "https://github.com/TheNody/EmissionProbe/pull/17",
+  "head_sha": "4eb540cee30f19fb04f10880cb4fa7b820badead",
+  "state": "closed",
+  "merged": true,
+  "merge_sha": "38bd7c6d40fd06419eb5e364ede59574e9a120ef",
+  "merged_at": "2026-12-10T19:02:49Z",
+  "checks": [
     {
-      "name": "MVP checks",
-      "url": "https://github.com/TheNody/EmissionProbe/actions/runs/48606374587",
+      "url": "https://github.com/TheNody/EmissionProbe/actions/runs/48622391784",
       "status": "completed",
-      "conclusion": "success",
-      "head_sha": "4bb3b3856dceb1f584d7e796c0f88e1d3cb47fcc"
+      "conclusion": "success"
     },
     {
-      "name": "MVP checks",
-      "url": "https://github.com/TheNody/EmissionProbe/actions/runs/48606358414",
+      "url": "https://github.com/TheNody/EmissionProbe/actions/runs/48622378712",
       "status": "completed",
-      "conclusion": "success",
-      "head_sha": "4bb3b3856dceb1f584d7e796c0f88e1d3cb47fcc"
+      "conclusion": "success"
     }
-  ],
-  "merged": true,
-  "merge_sha": "663c305e10f8970b6cfdd34f27f7771d12134258",
-  "state_before_merge": "open",
-  "state": "closed",
-  "merged_at": "2026-12-10T17:38:53Z"
+  ]
 }
